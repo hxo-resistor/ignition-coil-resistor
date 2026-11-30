@@ -1,7 +1,7 @@
 ---
 filename_slug: article_servo_braking_resistor_selection
 title: "伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法"
-date: 2026-11-27
+date: 2026-11-30
 description: "伺服制动电阻选型计算：从母线电压、电容、制动占空比推导阻值与功率，附计算公式、选型对照表与 HVW 推荐型号。"
 keywords: "伺服制动电阻,制动电阻计算,伺服驱动器,HVW电阻,制动电阻功率"
 canonical: https://www.hxo-lcr.cn/article_servo_braking_resistor_selection.html
@@ -81,7 +81,7 @@ shell_head: |
     "description": "伺服制动电阻选型计算：从母线电压、电容、制动占空比推导阻值与功率，附计算公式、选型对照表与 HVW 推荐型号。",
     "author": {"@type": "Organization", "name": "HXO Resistor", "url": "https://www.hxo-lcr.cn/"},
     "publisher": {"@type": "Organization", "name": "HXO Resistor", "url": "https://www.hxo-lcr.cn/"},
-    "datePublished": "2026-11-27",
+    "datePublished": "2026-11-30",
     "mainEntityOfPage": "https://www.hxo-lcr.cn/article_servo_braking_resistor_selection.html"
   }
   </script>
@@ -105,7 +105,7 @@ meta_info: |
                   <span class="tag">HVW系列</span>
                   <span class="tag">光伏储能</span>
                   <span class="tag">高压泄放</span>
-                  <span style="color: #a0aec0;">发布时间：2026-11-27</span>
+                  <span style="color: #a0aec0;">发布时间：2026-11-30</span>
               </div>
 shell_tail: |
   </article>
