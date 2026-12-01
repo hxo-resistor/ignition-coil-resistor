@@ -1,21 +1,12 @@
 {
-  "last_updated": "2026-11-28T09:00:22+08:00",
+  "last_updated": "2026-12-01T09:08:50+08:00",
   "window_days": 7,
   "recent_records": [
     {
-      "date": "2026-11-27",
-      "time": "2026-11-27 23:00:02",
+      "date": "2026-11-30",
+      "time": "2026-11-30 10:00:43",
       "slug": "article_servo_braking_resistor_selection",
-      "title": "伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=intl",
-      "platforms": [],
-      "success": false,
-      "summary": "0/2 成功"
-    },
-    {
-      "date": "2026-11-23",
-      "time": "2026-11-23 10:00:32",
-      "slug": "article_aerospace_ignition_resistor",
-      "title": "航空/军工级点火电阻要求有哪些？IG-S 无感陶瓷实心方案解析  区域=cn",
+      "title": "伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=cn",
       "platforms": [
         "website",
         "baidu",
@@ -34,7 +25,7 @@
     {
       "key": "baidu",
       "name": "百度",
-      "count": 10
+      "count": 11
     },
     {
       "key": "zhihu",
@@ -53,42 +44,52 @@
     }
   ],
   "last_task": {
-    "time": "2026-11-27 23:00:02",
+    "time": "2026-11-30 10:00:43",
     "slug": "article_servo_braking_resistor_selection",
-    "title": "伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=intl",
-    "success": false,
-    "ok_count": 0,
-    "total": 2,
+    "title": "伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=cn",
+    "success": true,
+    "ok_count": 4,
+    "total": 4,
     "actions": [
       {
-        "key": "linkedin",
-        "status": "失败",
-        "duration": 2.8
+        "key": "website",
+        "status": "成功",
+        "duration": 47.1
       },
       {
-        "key": "x",
-        "status": "失败",
-        "duration": 3.6
+        "key": "baidu",
+        "status": "成功",
+        "duration": 8.1
+      },
+      {
+        "key": "wechat",
+        "status": "成功",
+        "duration": 0.5
+      },
+      {
+        "key": "supabase",
+        "status": "成功",
+        "duration": 8.9
       }
     ]
   },
   "topic_pool": {
-    "remaining": 11,
+    "remaining": 10,
     "counts": {
-      "待写": 11,
-      "已完成": 9,
+      "待写": 10,
+      "已完成": 10,
       "暂停": 0
     },
     "total": 20,
-    "next": "伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法"
+    "next": "点火线圈抑制电阻的绝缘耐压测试：500V DC 还是 1000V DC？"
   },
   "supabase": {
     "available": false,
     "count": null
   },
   "totals": {
-    "runs_logged": 24,
-    "published_manifest": 7,
+    "runs_logged": 25,
+    "published_manifest": 8,
     "official_articles": 42
   }
 }
