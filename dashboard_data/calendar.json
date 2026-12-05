@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T09:00:02+08:00",
+  "last_updated": "2026-12-05T09:08:49+08:00",
   "published": [
     {
       "date": "2026-11-16",
@@ -30,6 +30,12 @@
       "platform": "多平台",
       "title": "为什么高端点火线圈用无感（非感性）抑制电阻？电感对高频的影响  区域=cn",
       "url": "https://www.hxo-lcr.cn/article_non_inductive_ignition_resistor.html"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "多平台",
+      "title": "焊机/逆变焊机中的泄放电阻与制动电阻选型要点  区域=cn",
+      "url": "https://www.hxo-lcr.cn/article_welder_bleeder_resistor.html"
     }
   ]
 }

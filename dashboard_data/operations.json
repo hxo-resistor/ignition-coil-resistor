@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-03T09:00:02+08:00",
+  "last_updated": "2026-12-05T09:08:49+08:00",
   "window_days": 7,
   "recent_records": [
+    {
+      "date": "2026-12-04",
+      "time": "2026-12-04 10:00:20",
+      "slug": "article_welder_bleeder_resistor",
+      "title": "焊机/逆变焊机中的泄放电阻与制动电阻选型要点  区域=cn",
+      "platforms": [
+        "website",
+        "baidu",
+        "supabase"
+      ],
+      "success": true,
+      "summary": "4/4 成功"
+    },
     {
       "date": "2026-12-02",
       "time": "2026-12-02 10:00:06",
@@ -33,12 +46,12 @@
     {
       "key": "website",
       "name": "官网",
-      "count": 43
+      "count": 44
     },
     {
       "key": "baidu",
       "name": "百度",
-      "count": 12
+      "count": 13
     },
     {
       "key": "zhihu",
@@ -53,13 +66,13 @@
     {
       "key": "supabase",
       "name": "Supabase",
-      "count": 11
+      "count": 12
     }
   ],
   "last_task": {
-    "time": "2026-12-02 10:00:06",
-    "slug": "article_non_inductive_ignition_resistor",
-    "title": "为什么高端点火线圈用无感（非感性）抑制电阻？电感对高频的影响  区域=cn",
+    "time": "2026-12-04 10:00:20",
+    "slug": "article_welder_bleeder_resistor",
+    "title": "焊机/逆变焊机中的泄放电阻与制动电阻选型要点  区域=cn",
     "success": true,
     "ok_count": 4,
     "total": 4,
@@ -67,12 +80,12 @@
       {
         "key": "website",
         "status": "成功",
-        "duration": 8.5
+        "duration": 6.9
       },
       {
         "key": "baidu",
         "status": "成功",
-        "duration": 0.7
+        "duration": 0.9
       },
       {
         "key": "wechat",
@@ -82,15 +95,15 @@
       {
         "key": "supabase",
         "status": "成功",
-        "duration": 12.9
+        "duration": 8.4
       }
     ]
   },
   "topic_pool": {
-    "remaining": 9,
+    "remaining": 8,
     "counts": {
-      "待写": 9,
-      "已完成": 11,
+      "待写": 8,
+      "已完成": 12,
       "暂停": 0
     },
     "total": 20,
@@ -101,8 +114,8 @@
     "count": null
   },
   "totals": {
-    "runs_logged": 26,
-    "published_manifest": 9,
-    "official_articles": 43
+    "runs_logged": 27,
+    "published_manifest": 10,
+    "official_articles": 44
   }
 }
