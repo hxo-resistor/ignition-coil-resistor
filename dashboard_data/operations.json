@@ -1,7 +1,16 @@
 {
-  "last_updated": "2026-12-05T09:08:49+08:00",
+  "last_updated": "2026-12-08T09:00:07+08:00",
   "window_days": 7,
   "recent_records": [
+    {
+      "date": "2026-12-08",
+      "time": "2026-12-08 02:04:39",
+      "slug": "article_thermal_fuse_temperatures",
+      "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl",
+      "platforms": [],
+      "success": false,
+      "summary": "0/2 成功"
+    },
     {
       "date": "2026-12-04",
       "time": "2026-12-04 10:00:20",
@@ -27,31 +36,18 @@
       ],
       "success": true,
       "summary": "4/4 成功"
-    },
-    {
-      "date": "2026-11-30",
-      "time": "2026-11-30 10:00:43",
-      "slug": "article_servo_braking_resistor_selection",
-      "title": "伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=cn",
-      "platforms": [
-        "website",
-        "baidu",
-        "supabase"
-      ],
-      "success": true,
-      "summary": "4/4 成功"
     }
   ],
   "platform_cumulative": [
     {
       "key": "website",
       "name": "官网",
-      "count": 44
+      "count": 45
     },
     {
       "key": "baidu",
       "name": "百度",
-      "count": 13
+      "count": 14
     },
     {
       "key": "zhihu",
@@ -66,36 +62,26 @@
     {
       "key": "supabase",
       "name": "Supabase",
-      "count": 12
+      "count": 13
     }
   ],
   "last_task": {
-    "time": "2026-12-04 10:00:20",
-    "slug": "article_welder_bleeder_resistor",
-    "title": "焊机/逆变焊机中的泄放电阻与制动电阻选型要点  区域=cn",
-    "success": true,
-    "ok_count": 4,
-    "total": 4,
+    "time": "2026-12-08 02:04:39",
+    "slug": "article_thermal_fuse_temperatures",
+    "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl",
+    "success": false,
+    "ok_count": 0,
+    "total": 2,
     "actions": [
       {
-        "key": "website",
-        "status": "成功",
-        "duration": 6.9
+        "key": "linkedin",
+        "status": "失败",
+        "duration": 5.5
       },
       {
-        "key": "baidu",
-        "status": "成功",
-        "duration": 0.9
-      },
-      {
-        "key": "wechat",
-        "status": "成功",
-        "duration": 0.5
-      },
-      {
-        "key": "supabase",
-        "status": "成功",
-        "duration": 8.4
+        "key": "x",
+        "status": "失败",
+        "duration": 5.7
       }
     ]
   },
@@ -114,8 +100,8 @@
     "count": null
   },
   "totals": {
-    "runs_logged": 27,
+    "runs_logged": 33,
     "published_manifest": 10,
-    "official_articles": 44
+    "official_articles": 45
   }
 }
