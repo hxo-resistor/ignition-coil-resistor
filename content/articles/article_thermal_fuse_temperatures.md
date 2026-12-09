@@ -1,7 +1,7 @@
 ---
 filename_slug: article_thermal_fuse_temperatures
 title: "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？"
-date: 2026-12-07
+date: 2026-12-09
 description: "温度保险电阻三大温度参数解读：保持温度、动作温度、极限温度的定义、测试方法与选型裕度，附 RXF 1W 221℃ 实例。"
 keywords: "温度保险电阻,保持温度,动作温度,极限温度,RXF"
 canonical: https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html
@@ -81,7 +81,7 @@ shell_head: |
     "description": "温度保险电阻三大温度参数解读：保持温度、动作温度、极限温度的定义、测试方法与选型裕度，附 RXF 1W 221℃ 实例。",
     "author": {"@type": "Organization", "name": "HXO Resistor", "url": "https://www.hxo-lcr.cn/"},
     "publisher": {"@type": "Organization", "name": "HXO Resistor", "url": "https://www.hxo-lcr.cn/"},
-    "datePublished": "2026-12-07",
+    "datePublished": "2026-12-09",
     "mainEntityOfPage": "https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html"
   }
   </script>
@@ -105,7 +105,7 @@ meta_info: |
                   <span class="tag">HVW系列</span>
                   <span class="tag">光伏储能</span>
                   <span class="tag">高压泄放</span>
-                  <span style="color: #a0aec0;">发布时间：2026-12-07</span>
+                  <span style="color: #a0aec0;">发布时间：2026-12-09</span>
               </div>
 shell_tail: |
   </article>
