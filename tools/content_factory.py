@@ -37,6 +37,27 @@ SOCIAL_DIR = WORK / "social"
 SITE = "https://www.hxo-lcr.cn"
 CONTACT = "resistor@hxo-lcr.cn"
 
+# 内贸（国内）转化配置：微信拿样 + 代理政策 + 现货/交期/技术支持
+WECHAT_ID = os.environ.get("HXO_WECHAT_ID", "hxo-resistor")
+AGENCY_POLICY = "诚招区域代理/经销商：价格保护、样片支持、一对一 FAE，量大可谈阶梯价"
+
+PRODUCT_DOMESTIC = {
+    "IG-C": dict(stock="常用阻值 1kΩ~20kΩ 现货", lead="现货 3 天发，定制 7~15 天", support="一对一 FAE 选型 + 免费测试报告"),
+    "IG-F": dict(stock="抗振型号现货", lead="现货 3 天发，定制 7~15 天", support="一对一 FAE 选型 + 免费测试报告"),
+    "IG-S": dict(stock="无感型号接受来样定制", lead="打样 7~15 天，可谈量产", support="专利无感工艺，支持 OEM/ODM"),
+    "RXF": dict(stock="RXF 1W 12Ω 221℃ 现货", lead="现货 3 天发（CQC 认证）", support="过温过流方案定制"),
+    "HVW": dict(stock="1W~50W 多规格现货", lead="现货 3 天发，定制 7~15 天", support="高压脉冲方案选型"),
+}
+
+# 外贸（海外）转化配置：下载 Datasheet / 填表拿样
+DATASHEET_FILES = {
+    "IG-C": "IG-C_Datasheet.pdf",
+    "IG-F": "IG-F_Datasheet.pdf",
+    "IG-S": "IG-S_Datasheet.pdf",
+    "RXF": "Product_Catalog.pdf",
+    "HVW": "Product_Catalog.pdf",
+}
+
 # ---------------------------------------------------------------------------
 # 产品线 CTA（中英，用于结尾转化）
 # ---------------------------------------------------------------------------
@@ -829,11 +850,128 @@ def build_wechat(spec):
 
 
 # ---------------------------------------------------------------------------
+# 内贸线（国内代理/采购版）· 外贸线（海外工程师版）双轨内容
+# ---------------------------------------------------------------------------
+def _intel_section():
+    """市场情报段落（有则注入，无则空串）。"""
+    try:
+        import intel  # noqa: E402
+        s = intel.summary_cn()
+    except Exception:
+        s = ""
+    return ("## 近期市场行情（真实情报）\n\n" + s + "\n") if s else ""
+
+
+def build_domestic(spec):
+    """内贸版：全中文，代理/采购视角，主打现货库存、交期、技术支持、代理政策，结尾微信拿样。"""
+    meta = PRODUCT_DOMESTIC.get(_cta_key(spec["product"]), PRODUCT_DOMESTIC["IG-C"])
+    intel = _intel_section()
+    pain = "\n".join(f"- {x}" for x in spec["pain"])
+    params = "\n".join(f"- **{a}**：{b}（{c}）" for a, b, c in spec["params"])
+    myths = "\n".join(f"- {m}" for m in spec["myths"])
+    certs = "、".join(spec.get("certifications", [])) or "CQC/UL"
+    body = f"""# {spec['title']}
+
+> {spec['hook']}
+
+{spec['desc']}
+
+## 采购/代理最关心的四件事
+
+- **现货库存**：{meta['stock']}
+- **交货周期**：{meta['lead']}
+- **技术支持**：{meta['support']}
+- **代理政策**：{AGENCY_POLICY}
+
+## 客户为什么选它（选型/采购痛点）
+
+{pain}
+
+## 关键参数速查
+
+{params}
+
+## 认证资质
+
+本产品线通过 **{certs}** 认证，可提供完整检测报告；常用型号现货，支持来样/来图定制。
+
+{intel}## 常见误区（拿去回复客户）
+
+{myths}
+
+## 立即拿样 / 询价
+
+- 加微信 **{WECHAT_ID}**，备注「{spec['product']} 拿样」，免费寄样
+- 邮箱：{CONTACT}
+- 定制 / OEM / ODM：7~15 天打样，支持小批量混批
+"""
+    return {"title": spec["title"], "body": body}
+
+
+def build_overseas(spec, en=None):
+    """外贸版：全英文，工程师硬核，主打 AEC-Q200 认证 + 性能数据，结尾填表/下载拿 Datasheet。"""
+    en = en or _en_fields(spec)
+    certs = ", ".join(spec.get("certifications", []))
+    points = "\n".join(f"- {pt}" for pt in en["points_en"])
+    data = "\n".join(f"- {d}" for d in en["data_en"])
+    ds = DATASHEET_FILES.get(_cta_key(spec["product"]), "Product_Catalog.pdf")
+    body = f"""# {en['title_en']}
+
+> {en['hook_en']}
+
+{en['desc_en']}
+
+## Key takeaways
+
+{points}
+
+## Performance data
+
+{data}
+
+## Certifications
+
+{certs}
+
+## Application case
+
+{en['case_en']}
+
+## Manufacturing & QC
+
+{en['mfg_en']}
+
+## Get the datasheet & request samples
+
+- Download datasheet: {SITE}/{ds}
+- Request full datasheet / samples: {CONTACT}
+- 100% outgoing test; AEC-Q200 / CQC / UL certified
+"""
+    return {"title": en["title_en"], "body": body}
+
+
+def build_moments(spec):
+    """内贸朋友圈素材：短、直击采购诉求、带微信拿样。"""
+    meta = PRODUCT_DOMESTIC.get(_cta_key(spec["product"]), PRODUCT_DOMESTIC["IG-C"])
+    return (f"{spec['hook']}\n"
+            f"{spec['title']}\n"
+            f"现货：{meta['stock']}｜交期：{meta['lead']}\n"
+            f"加微信 {WECHAT_ID} 拿样，备注「{spec['product']}」")
+
+
+def build_xiaohongshu(spec):
+    """内贸小红书笔记：痛点钩子 + 卖点 + 话题。"""
+    pain = "\n".join(f"- {p}" for p in spec["pain"])
+    return f"{spec['hook']}\n\n{spec['desc']}\n\n{pain}\n\n#点火电阻 #选型 #电子元器件 #采购"
+
+
+# ---------------------------------------------------------------------------
 # 统一社交内容导出
 # ---------------------------------------------------------------------------
 def build_social(spec, review=True):
+    en = _en_fields(spec)
     s = dict(spec)
-    s.update(_en_fields(spec))
+    s.update(en)
     linkedin = build_en_linkedin(s)
     x = build_en_x(s)
     if review:
@@ -849,6 +987,10 @@ def build_social(spec, review=True):
         "title_en": s["title_en"],
         "zhihu": build_zhihu(spec),
         "wechat": build_wechat(spec),
+        "domestic": build_domestic(spec),
+        "overseas": build_overseas(spec, en),
+        "moments": build_moments(spec),
+        "xiaohongshu": build_xiaohongshu(spec),
         "linkedin": linkedin,
         "x": x,
         "hashtags_en": gen_hashtags(s, "en", 5),
@@ -918,6 +1060,7 @@ def main():
     ap = argparse.ArgumentParser(description="内容工厂：预览/导出差异化中英内容")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--slug")
+    ap.add_argument("--dual", action="store_true", help="仅预览双轨版（内贸中文 + 外贸英文）")
     args = ap.parse_args()
 
     if args.list:
@@ -930,6 +1073,16 @@ def main():
         if not spec:
             raise SystemExit(f"未找到 slug: {args.slug}")
         s = build_social(spec)
+        if args.dual:
+            print("=" * 70)
+            print("【内贸版 · 国内代理/采购 · 中文】")
+            print("=" * 70)
+            print(s["domestic"]["body"])
+            print("\n" + "=" * 70)
+            print("【外贸版 · 海外工程师 · English】")
+            print("=" * 70)
+            print(s["overseas"]["body"])
+            return
         print("=" * 70)
         print(f"[中文标题] {spec['title']}")
         print(f"[英文标题] {spec['title_en']}")

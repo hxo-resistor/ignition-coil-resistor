@@ -5,7 +5,7 @@
 统计每日 Token 消耗，超过阈值自动降级，防止 API 被刷爆。
 
 价格（元/千 token，可按 DeepSeek 实际价调整）：
-    HXO_DAILY_BUDGET      每日预算上限，默认 10.0 元
+    HXO_DAILY_BUDGET      每日预算上限，默认 3.0 元
     HXO_MONTHLY_BUDGET    每月预算上限，默认 100.0 元
     HXO_PRICE_INPUT_1K    输入价，默认 0.002 元/千 token（deepseek-chat ≈ ¥2/M）
     HXO_PRICE_OUTPUT_1K   输出价，默认 0.008 元/千 token（deepseek-chat ≈ ¥8/M）
@@ -29,7 +29,7 @@ except Exception:
 REPO = Path(__file__).resolve().parent.parent
 STATE = REPO / "work" / "cost_state.json"
 
-DAILY_BUDGET_YUAN = float(os.environ.get("HXO_DAILY_BUDGET", "10.0"))
+DAILY_BUDGET_YUAN = float(os.environ.get("HXO_DAILY_BUDGET", "3.0"))
 MONTHLY_BUDGET_YUAN = float(os.environ.get("HXO_MONTHLY_BUDGET", "100.0"))
 PRICE_INPUT_1K = float(os.environ.get("HXO_PRICE_INPUT_1K", "0.002"))
 PRICE_OUTPUT_1K = float(os.environ.get("HXO_PRICE_OUTPUT_1K", "0.008"))

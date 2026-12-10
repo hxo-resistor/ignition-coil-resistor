@@ -4,7 +4,7 @@
 
 每次调用 LLM 前，先估算本次成本：
     1. 单次请求预估 > HXO_SINGLE_LIMIT（默认 0.1 元）→ sys.exit(1) 强行退出
-    2. 今日累计 + 本次预估 > HXO_HARD_DAILY_LIMIT（默认 1.0 元）→ sys.exit(1) 强行退出
+    2. 今日累计 + 本次预估 > HXO_HARD_DAILY_LIMIT（默认 3.0 元）→ sys.exit(1) 强行退出
 
 这是硬闸：超限直接终止进程，绝不靠模型自己判断、绝不后台循环。
 """
@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import cost_guard  # noqa: E402
 
 SINGLE_LIMIT_YUAN = float(os.environ.get("HXO_SINGLE_LIMIT", "0.1"))
-DAILY_HARD_LIMIT_YUAN = float(os.environ.get("HXO_HARD_DAILY_LIMIT", "10.0"))
+DAILY_HARD_LIMIT_YUAN = float(os.environ.get("HXO_HARD_DAILY_LIMIT", "3.0"))
 
 
 def estimate_tokens(text: str) -> int:
