@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T09:00:07+08:00",
+  "last_updated": "2026-12-10T20:42:41+08:00",
   "published": [
     {
       "date": "2026-11-16",
@@ -45,6 +45,12 @@
     },
     {
       "date": "2026-12-08",
+      "platform": "部分失败",
+      "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl",
+      "url": "https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html"
+    },
+    {
+      "date": "2026-12-09",
       "platform": "部分失败",
       "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl",
       "url": "https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html"

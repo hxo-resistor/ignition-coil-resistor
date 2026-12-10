@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-08T09:00:07+08:00",
+  "last_updated": "2026-12-10T20:42:41+08:00",
   "window_days": 7,
   "recent_records": [
     {
-      "date": "2026-12-08",
-      "time": "2026-12-08 02:04:39",
+      "date": "2026-12-09",
+      "time": "2026-12-09 22:30:02",
       "slug": "article_thermal_fuse_temperatures",
       "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl",
       "platforms": [],
@@ -16,19 +16,6 @@
       "time": "2026-12-04 10:00:20",
       "slug": "article_welder_bleeder_resistor",
       "title": "焊机/逆变焊机中的泄放电阻与制动电阻选型要点  区域=cn",
-      "platforms": [
-        "website",
-        "baidu",
-        "supabase"
-      ],
-      "success": true,
-      "summary": "4/4 成功"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "2026-12-02 10:00:06",
-      "slug": "article_non_inductive_ignition_resistor",
-      "title": "为什么高端点火线圈用无感（非感性）抑制电阻？电感对高频的影响  区域=cn",
       "platforms": [
         "website",
         "baidu",
@@ -66,7 +53,7 @@
     }
   ],
   "last_task": {
-    "time": "2026-12-08 02:04:39",
+    "time": "2026-12-09 22:30:02",
     "slug": "article_thermal_fuse_temperatures",
     "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl",
     "success": false,
@@ -76,12 +63,12 @@
       {
         "key": "linkedin",
         "status": "失败",
-        "duration": 5.5
+        "duration": 0.9
       },
       {
         "key": "x",
         "status": "失败",
-        "duration": 5.7
+        "duration": 0.7
       }
     ]
   },
@@ -100,7 +87,7 @@
     "count": null
   },
   "totals": {
-    "runs_logged": 33,
+    "runs_logged": 36,
     "published_manifest": 10,
     "official_articles": 45
   }
