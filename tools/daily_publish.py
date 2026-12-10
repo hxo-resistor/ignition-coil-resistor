@@ -28,6 +28,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import content_factory  # noqa: E402
+import self_evolve  # noqa: E402
 import self_optimize  # noqa: E402
 import tz  # noqa: E402
 
@@ -191,6 +192,15 @@ def publish_cn(dry_run, also_intl=False):
     if not POOL.exists():
         log(f"[错误] 选题池不存在: {POOL}")
         sys.exit(2)
+
+    # 0) 发帖前本地自进化：读日志找高效类型/热词，一次极小调用调整今日提示词（失败不阻断）
+    try:
+        _evolved = self_evolve.ensure_today(dry_run=dry_run)
+        if _evolved.get("prompt_hint"):
+            log(f"[自进化] 今日 hint：{_evolved['prompt_hint']}")
+    except Exception as e:
+        log(f"[自进化] 异常（忽略）：{e}")
+
     _, rows = parse_pool()
     _replenish_pool(rows, dry_run)
     _, rows = parse_pool()

@@ -128,12 +128,19 @@ def translate_batch(texts: list, target: str = "en"):
 
 
 def _effective_system_prompt() -> str:
-    """翻译提示词 + 自升级模块的调优 hint（若有）。"""
+    """翻译提示词 + 自进化模块的调优 hint（若有），退回到 self_optimize 静态 hint。"""
+    hint = ""
     try:
-        import self_optimize  # noqa: E402
-        hint = self_optimize.prompt_profile()
+        import self_evolve  # noqa: E402
+        hint = self_evolve.prompt_hint()
     except Exception:
         hint = ""
+    if not hint:
+        try:
+            import self_optimize  # noqa: E402
+            hint = self_optimize.prompt_profile()
+        except Exception:
+            hint = ""
     if hint:
         return SYSTEM_PROMPT + "\n\nAdditional style guidance: " + hint
     return SYSTEM_PROMPT
