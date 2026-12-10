@@ -5,10 +5,12 @@
 默认使用 DeepSeek（国内直连、便宜、质量高）：
     DEEPSEEK_API_KEY   必填。API Key（申请：https://platform.deepseek.com）
     DEEPSEEK_BASE_URL  可选。默认 https://api.deepseek.com/v1
-    DEEPSEEK_MODEL     可选。默认 deepseek-chat
 
-也可用通用 OpenAI 兼容变量覆盖（接其它厂商时用）：
-    HXO_LLM_API_KEY / HXO_LLM_BASE_URL / HXO_LLM_MODEL
+模型强制锁定为 deepseek-chat：绝对禁止调用 deepseek-reasoner（V4 Pro），
+不接受任何环境变量或参数覆盖（用户指令）。
+
+也可用通用 OpenAI 兼容变量覆盖 base url / key（接其它厂商时用）：
+    HXO_LLM_API_KEY / HXO_LLM_BASE_URL
 
 用法：
     python tools/translate.py --text "点火线圈抑制电阻怎么选？" --lang en
@@ -25,11 +27,9 @@ except Exception:
     pass
 
 DEFAULT_BASE_URL = "https://api.deepseek.com/v1"
-# 模型降级：默认一律用便宜档 deepseek-chat。
-# 用户指令：绝对禁止调用 deepseek-reasoner（V4 Pro）。故 PRO 也强制降级为 cheap。
-MODEL_CHEAP = "deepseek-chat"
-DEFAULT_MODEL = MODEL_CHEAP
-MODEL_PRO = MODEL_CHEAP  # 禁止 reasoner：任何"核心"路径也只用 cheap
+# 用户指令：绝对禁止调用 deepseek-reasoner（V4 Pro），强制一律用 deepseek-chat。
+# 仅保留一个模型常量，任何"核心/普通"路径都用它，不接受 env 或参数覆盖。
+MODEL = "deepseek-chat"
 
 # 强调：硬核 B2B 技术营销，工程师对工程师，专业严谨、数据说话、展示制造与品控实力
 SYSTEM_PROMPT = (
@@ -57,12 +57,8 @@ def _base_url() -> str:
     return os.environ.get("HXO_LLM_BASE_URL") or os.environ.get("DEEPSEEK_BASE_URL") or DEFAULT_BASE_URL
 
 
-def _model() -> str:
-    return os.environ.get("HXO_LLM_MODEL") or os.environ.get("DEEPSEEK_MODEL") or DEFAULT_MODEL
-
-
-def chat(system: str, user: str, temperature: float = 0.3, model: str = None) -> str:
-    """通用 DeepSeek 对话（默认便宜模型，带 token_guard 硬闸 + cost_guard 护栏）。
+def chat(system: str, user: str, temperature: float = 0.3) -> str:
+    """通用 DeepSeek 对话（模型硬锁定为 deepseek-chat，带 token_guard 硬闸 + cost_guard 护栏）。
 
     不携带任何历史记录：每次只发送「系统提示词 + 当前文本」。
     """
@@ -79,7 +75,7 @@ def chat(system: str, user: str, temperature: float = 0.3, model: str = None) ->
         print(f"[token_guard] 拦截异常: {e}", file=sys.stderr, flush=True)
     url = _base_url().rstrip("/") + "/chat/completions"
     payload = {
-        "model": model or MODEL_CHEAP,
+        "model": MODEL,  # 硬强制 deepseek-chat，禁止 reasoner
         "messages": [
             {"role": "system", "content": system},
             {"role": "user", "content": user},
@@ -100,8 +96,8 @@ def chat(system: str, user: str, temperature: float = 0.3, model: str = None) ->
 
 
 def chat_pro(system: str, user: str, temperature: float = 0.3) -> str:
-    """核心长文推理专用（更贵的 PRO 模型）。仅在明确标记的核心链路调用。"""
-    return chat(system, user, temperature, model=MODEL_PRO)
+    """核心长文推理专用（与 chat 同模型，模型已硬锁定 deepseek-chat）。"""
+    return chat(system, user, temperature)
 
 
 BATCH_SEP = "<<<SEP>>>"

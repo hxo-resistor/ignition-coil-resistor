@@ -780,3 +780,1334 @@
 [2026-11-16 10:00:33]   合计: 3/4 成功
 [2026-11-16 10:00:33] ======================================================================
 [2026-11-16 10:00:33] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-11-23 10:00:32] ======================================================================
+[2026-11-23 10:00:32] publish_all.py  文章=article_aerospace_ignition_resistor  标题=航空/军工级点火电阻要求有哪些？IG-S 无感陶瓷实心方案解析  区域=cn
+[2026-11-23 10:00:32] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-11-23 10:00:32] ======================================================================
+[2026-11-23 10:00:33] [索引] 已插入 articles.html 索引 (技术解析 · 2026-11-23) → 由 website 动作一并提交
+[2026-11-23 10:00:33] [sitemap] 已追加 sitemap.xml (https://www.hxo-lcr.cn/article_aerospace_ignition_resistor.html · 2026-11-23) → 由 website 动作一并提交
+[2026-11-23 10:00:33] --- 动作 [website] 官网发布 (git push) 开始 ---
+[2026-11-23 10:00:33]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n1_website.py
+[2026-11-23 10:00:43]     | {"ok": true, "action": "website", "commit": "22eefb81097221fc1593e11b5bfc89374129d6d7", "pushed": true}
+[2026-11-23 10:00:43] --- 动作 [website] 官网发布 (git push) 结束: 成功 (10.2s) {"action": "website", "commit": "22eefb81097221fc1593e11b5bfc89374129d6d7", "pushed": true} ---
+[2026-11-23 10:00:46] --- 动作 [baidu] 百度推送 开始 ---
+[2026-11-23 10:00:46]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n2_baidu.py --slugs article_aerospace_ignition_resistor
+[2026-11-23 10:00:48]     | {"ok": true, "action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "raw": {"remain": 8, "success": 2}, "http": 200}
+[2026-11-23 10:00:48] --- 动作 [baidu] 百度推送 结束: 成功 (2.0s) {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200} ---
+[2026-11-23 10:00:51] --- 动作 [wechat] 微信公众号草稿 开始 ---
+[2026-11-23 10:00:51]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n9_wechat.py --slug article_aerospace_ignition_resistor
+[2026-11-23 10:00:51]     | {"ok": true, "action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-11-23 10:00:51] --- 动作 [wechat] 微信公众号草稿 结束: 成功 (0.5s) {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"} ---
+[2026-11-23 10:00:54] --- 动作 [supabase] Supabase 同步 开始 ---
+[2026-11-23 10:00:54]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n5_supabase.py --slug article_aerospace_ignition_resistor
+[2026-11-23 10:01:21]     | {"ok": true, "action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_aerospace_ignition_resistor", "product_id": "ig-s-ceramic", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_aerospace_ignition_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-11-23 10:01:21]     ! [warn] Supabase 网络不可达（existence check）：HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_aerospace_ignition_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-11-23 10:01:21] --- 动作 [supabase] Supabase 同步 结束: 成功 (26.9s) {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_aerospace_ignition_resistor", "product_id": "ig-s-ceramic", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_aerospace_ignition_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"} ---
+[2026-11-23 10:01:21] 
+[2026-11-23 10:01:21] ======================================================================
+[2026-11-23 10:01:21] 汇总报告
+[2026-11-23 10:01:21] ======================================================================
+[2026-11-23 10:01:21]   [OK  ] website      10.2s  {"action": "website", "commit": "22eefb81097221fc1593e11b5bfc89374129d6d7", "pushed": true}
+[2026-11-23 10:01:21]   [OK  ] baidu         2.0s  {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200}
+[2026-11-23 10:01:21]   [OK  ] wechat        0.5s  {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-11-23 10:01:21]   [OK  ] supabase     26.9s  {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_aerospace_ignition_resistor", "product_id": "ig-s-ceramic", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_aerospace_ignition_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-11-23 10:01:21]   合计: 4/4 成功
+[2026-11-23 10:01:21] ======================================================================
+[2026-11-23 10:01:21] 已写入 work\published_manifest.json
+[2026-11-23 10:01:21] 全部动作成功。
+[2026-11-27 17:14:07] ======================================================================
+[2026-11-27 17:14:07] publish_all.py  文章=article_servo_braking_resistor_selection  标题=伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=cn
+[2026-11-27 17:14:07] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-11-27 17:14:07] ======================================================================
+[2026-11-27 17:14:07] [索引] 已插入 articles.html 索引 (选型指南 · 2026-11-27) → 由 website 动作一并提交
+[2026-11-27 17:14:07] [sitemap] 已追加 sitemap.xml (https://www.hxo-lcr.cn/article_servo_braking_resistor_selection.html · 2026-11-27) → 由 website 动作一并提交
+[2026-11-27 17:14:07] --- 动作 [website] 官网发布 (git push) 开始 ---
+[2026-11-27 17:14:07]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n1_website.py
+[2026-11-27 17:14:09]     | {"ok": false, "action": "website", "error": "git push failed: fatal: unable to access 'https://github.com/hxo-resistor/ignition-coil-resistor.git/': Failed to connect to github.com:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server\n"}
+[2026-11-27 17:14:09] --- 动作 [website] 官网发布 (git push) 结束: 失败 (1.4s) {"action": "website", "error": "git push failed: fatal: unable to access 'https://github.com/hxo-resistor/ignition-coil-resistor.git/': Failed to connect to github.com:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server\n"} ---
+[2026-11-27 17:14:12] --- 动作 [baidu] 百度推送 开始 ---
+[2026-11-27 17:14:12]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n2_baidu.py --slugs article_servo_braking_resistor_selection
+[2026-11-27 17:14:14]     | {"ok": false, "action": "baidu", "error": "request failed: HTTPConnectionPool(host='127.0.0.1', port=7897): Max retries exceeded with url: http://data.zz.baidu.com/urls?site=www.hxo-lcr.cn&token=StZI77pKI1nwhzFp (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=7897): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。\")))"}
+[2026-11-27 17:14:14] --- 动作 [baidu] 百度推送 结束: 失败 (2.5s) {"action": "baidu", "error": "request failed: HTTPConnectionPool(host='127.0.0.1', port=7897): Max retries exceeded with url: http://data.zz.baidu.com/urls?site=www.hxo-lcr.cn&token=StZI77pKI1nwhzFp (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=7897): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。\")))"} ---
+[2026-11-27 17:14:17] --- 动作 [wechat] 微信公众号草稿 开始 ---
+[2026-11-27 17:14:17]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n9_wechat.py --slug article_servo_braking_resistor_selection
+[2026-11-27 17:14:18]     | {"ok": true, "action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-11-27 17:14:18] --- 动作 [wechat] 微信公众号草稿 结束: 成功 (0.6s) {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"} ---
+[2026-11-27 17:14:21] --- 动作 [supabase] Supabase 同步 开始 ---
+[2026-11-27 17:14:21]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n5_supabase.py --slug article_servo_braking_resistor_selection
+[2026-11-27 17:14:36]     | {"ok": true, "action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_servo_braking_resistor_selection", "product_id": "hv-wirewound", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_servo_braking_resistor_selection&select=id (Caused by NameResolutionError(\"HTTPSConnection(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Failed to resolve 'whnmtkrmvqayfhpmrdiq.supabase.co' ([Errno 11001] getaddrinfo failed)\"))"}
+[2026-11-27 17:14:36]     ! [warn] Supabase 网络不可达（existence check）：HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_servo_braking_resistor_selection&select=id (Caused by NameResolutionError("HTTPSConnection(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Failed to resolve 'whnmtkrmvqayfhpmrdiq.supabase.co' ([Errno 11001] getaddrinfo failed)"))
+[2026-11-27 17:14:36] --- 动作 [supabase] Supabase 同步 结束: 成功 (14.8s) {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_servo_braking_resistor_selection", "product_id": "hv-wirewound", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_servo_braking_resistor_selection&select=id (Caused by NameResolutionError(\"HTTPSConnection(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Failed to resolve 'whnmtkrmvqayfhpmrdiq.supabase.co' ([Errno 11001] getaddrinfo failed)\"))"} ---
+[2026-11-27 17:14:36] 
+[2026-11-27 17:14:36] ======================================================================
+[2026-11-27 17:14:36] 汇总报告
+[2026-11-27 17:14:36] ======================================================================
+[2026-11-27 17:14:36]   [FAIL] website       1.4s  {"action": "website", "error": "git push failed: fatal: unable to access 'https://github.com/hxo-resistor/ignition-coil-resistor.git/': Failed to connect to github.com:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server\n"}
+[2026-11-27 17:14:36]   [FAIL] baidu         2.5s  {"action": "baidu", "error": "request failed: HTTPConnectionPool(host='127.0.0.1', port=7897): Max retries exceeded with url: http://data.zz.baidu.com/urls?site=www.hxo-lcr.cn&token=StZI77pKI1nwhzFp (Caused by ProxyError('Unable to connect to proxy', NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=7897): Failed to establish a new connection: [WinError 10061] 由于目标计算机积极拒绝，无法连接。\")))"}
+[2026-11-27 17:14:36]   [OK  ] wechat        0.6s  {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-11-27 17:14:36]   [OK  ] supabase     14.8s  {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_servo_braking_resistor_selection", "product_id": "hv-wirewound", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_servo_braking_resistor_selection&select=id (Caused by NameResolutionError(\"HTTPSConnection(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Failed to resolve 'whnmtkrmvqayfhpmrdiq.supabase.co' ([Errno 11001] getaddrinfo failed)\"))"}
+[2026-11-27 17:14:36]   合计: 2/4 成功
+[2026-11-27 17:14:36] ======================================================================
+[2026-11-27 17:14:36] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-11-27 22:00:02] ======================================================================
+[2026-11-27 22:00:02] publish_all.py  文章=article_servo_braking_resistor_selection  标题=伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=intl
+[2026-11-27 22:00:02] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-11-27 22:00:02] ======================================================================
+[2026-11-27 22:00:02] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-11-27 22:00:02]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Servo Braking Resistor Selection: Complete Power, Resistance & Duty-Cycle Math --text Servo axis runaway on e-stop? Wrong braking resistor → energy can't dump → bus voltage spikes.
+
+Servo Braking Resistor Selection: Complete Power, Resistance & Duty-Cycle Math
+
+• 最小阻值: R_min = U_dc² / P_peak
+• 平均功率: P_avg = E × f × 占空比
+• 占空比: ≤10%~50%
+• 耐压: ≥ 母线电压
+
+• Certifications: CQC, UL
+• Real-world case: 高速定位伺服频繁急停，HVW 高占空比型号解决母线过压报警。
+• Manufacturing & QC: 100% 耐压测试。
+
+HVW: 0.1Ω~651kΩ, 1W~50W, 10kV+ withstand, 5kJ+ pulse, CQC/UL certified.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #UL #HighVoltage #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-11-27 22:00:04]     | {"ok": true, "action": "buffer", "results": [{"channel": "6a9ecd14cd8b9c702c228760", "ok": true, "post_id": "6b098ce334d224b14a89ec98", "status": "scheduled"}]}
+[2026-11-27 22:00:04] --- 动作 [linkedin] LinkedIn 发布 结束: 成功 (2.2s) {"action": "buffer", "results": [{"channel": "6a9ecd14", "ok": true}]} ---
+[2026-11-27 22:00:07] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-11-27 22:00:07]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Servo Braking Resistor Selection: Complete Power, Resistance & Duty-Cycle Math --text 最小阻值: R_min = U_dc² / P_peak — Servo axis runaway on e-stop? Wrong braking resistor → energy can't dump → bus voltage spikes. https://www.hxo-lcr.cn/article_servo_braking_resistor_selection.html #CQC #UL #HighVoltage --channels 6ac640c66a5c39ccb63fed31
+[2026-11-27 22:00:11]     | {"ok": true, "action": "buffer", "results": [{"channel": "6ac640c66a5c39ccb63fed31", "ok": true, "post_id": "6b098ce832c212878fd548fd", "status": "scheduled"}]}
+[2026-11-27 22:00:11] --- 动作 [x] X (Twitter) 发布 结束: 成功 (3.5s) {"action": "buffer", "results": [{"channel": "6ac640c6", "ok": true}]} ---
+[2026-11-27 22:00:11] 
+[2026-11-27 22:00:11] ======================================================================
+[2026-11-27 22:00:11] 汇总报告
+[2026-11-27 22:00:11] ======================================================================
+[2026-11-27 22:00:11]   [OK  ] linkedin      2.2s  {"action": "buffer", "results": [{"channel": "6a9ecd14", "ok": true}]}
+[2026-11-27 22:00:11]   [OK  ] x             3.5s  {"action": "buffer", "results": [{"channel": "6ac640c6", "ok": true}]}
+[2026-11-27 22:00:11]   合计: 2/2 成功
+[2026-11-27 22:00:11] ======================================================================
+[2026-11-27 22:00:11] 全部动作成功。
+[2026-11-27 22:30:02] ======================================================================
+[2026-11-27 22:30:02] publish_all.py  文章=article_servo_braking_resistor_selection  标题=伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=intl
+[2026-11-27 22:30:02] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-11-27 22:30:02] ======================================================================
+[2026-11-27 22:30:02] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-11-27 22:30:02]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Servo Braking Resistor Selection: Complete Power, Resistance & Duty-Cycle Math --text Servo axis runaway on e-stop? Wrong braking resistor → energy can't dump → bus voltage spikes.
+
+Servo Braking Resistor Selection: Complete Power, Resistance & Duty-Cycle Math
+
+• 最小阻值: R_min = U_dc² / P_peak
+• 平均功率: P_avg = E × f × 占空比
+• 占空比: ≤10%~50%
+• 耐压: ≥ 母线电压
+
+• Certifications: CQC, UL
+• Real-world case: 高速定位伺服频繁急停，HVW 高占空比型号解决母线过压报警。
+• Manufacturing & QC: 100% 耐压测试。
+
+HVW: 0.1Ω~651kΩ, 1W~50W, 10kV+ withstand, 5kJ+ pulse, CQC/UL certified.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #UL #HighVoltage #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-11-27 22:30:04]     | {"ok": false, "action": "buffer", "results": [{"channel": "6a9ecd14cd8b9c702c228760", "ok": false, "error": "Invalid post: Whoops, it looks like you've already got this one scheduled or posted around the same time. We're not able to post the same thing twice so close together."}]}
+[2026-11-27 22:30:04] --- 动作 [linkedin] LinkedIn 发布 结束: 失败 (2.1s) {"action": "buffer", "results": [{"channel": "6a9ecd14", "ok": false}]} ---
+[2026-11-27 22:30:07] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-11-27 22:30:07]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Servo Braking Resistor Selection: Complete Power, Resistance & Duty-Cycle Math --text 最小阻值: R_min = U_dc² / P_peak — Servo axis runaway on e-stop? Wrong braking resistor → energy can't dump → bus voltage spikes. https://www.hxo-lcr.cn/article_servo_braking_resistor_selection.html #CQC #UL #HighVoltage --channels 6ac640c66a5c39ccb63fed31
+[2026-11-27 22:30:09]     | {"ok": true, "action": "buffer", "results": [{"channel": "6ac640c66a5c39ccb63fed31", "ok": true, "post_id": "6b0993f0bb117e5ba752b26d", "status": "scheduled"}]}
+[2026-11-27 22:30:09] --- 动作 [x] X (Twitter) 发布 结束: 成功 (2.4s) {"action": "buffer", "results": [{"channel": "6ac640c6", "ok": true}]} ---
+[2026-11-27 22:30:09] 
+[2026-11-27 22:30:09] ======================================================================
+[2026-11-27 22:30:09] 汇总报告
+[2026-11-27 22:30:09] ======================================================================
+[2026-11-27 22:30:09]   [FAIL] linkedin      2.1s  {"action": "buffer", "results": [{"channel": "6a9ecd14", "ok": false}]}
+[2026-11-27 22:30:09]   [OK  ] x             2.4s  {"action": "buffer", "results": [{"channel": "6ac640c6", "ok": true}]}
+[2026-11-27 22:30:09]   合计: 1/2 成功
+[2026-11-27 22:30:09] ======================================================================
+[2026-11-27 22:30:09] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-11-27 23:00:02] ======================================================================
+[2026-11-27 23:00:02] publish_all.py  文章=article_servo_braking_resistor_selection  标题=伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=intl
+[2026-11-27 23:00:02] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-11-27 23:00:02] ======================================================================
+[2026-11-27 23:00:02] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-11-27 23:00:02]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Servo Braking Resistor Selection: Complete Power, Resistance & Duty-Cycle Math --text Servo axis runaway on e-stop? Wrong braking resistor → energy can't dump → bus voltage spikes.
+
+Servo Braking Resistor Selection: Complete Power, Resistance & Duty-Cycle Math
+
+• 最小阻值: R_min = U_dc² / P_peak
+• 平均功率: P_avg = E × f × 占空比
+• 占空比: ≤10%~50%
+• 耐压: ≥ 母线电压
+
+• Certifications: CQC, UL
+• Real-world case: 高速定位伺服频繁急停，HVW 高占空比型号解决母线过压报警。
+• Manufacturing & QC: 100% 耐压测试。
+
+HVW: 0.1Ω~651kΩ, 1W~50W, 10kV+ withstand, 5kJ+ pulse, CQC/UL certified.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #UL #HighVoltage #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-11-27 23:00:05]     | {"ok": false, "action": "buffer", "results": [{"channel": "6a9ecd14cd8b9c702c228760", "ok": false, "error": "Invalid post: Whoops, it looks like you've already got this one scheduled or posted around the same time. We're not able to post the same thing twice so close together."}]}
+[2026-11-27 23:00:05] --- 动作 [linkedin] LinkedIn 发布 结束: 失败 (2.8s) {"action": "buffer", "results": [{"channel": "6a9ecd14", "ok": false}]} ---
+[2026-11-27 23:00:08] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-11-27 23:00:08]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Servo Braking Resistor Selection: Complete Power, Resistance & Duty-Cycle Math --text 最小阻值: R_min = U_dc² / P_peak — Servo axis runaway on e-stop? Wrong braking resistor → energy can't dump → bus voltage spikes. https://www.hxo-lcr.cn/article_servo_braking_resistor_selection.html #CQC #UL #HighVoltage --channels 6ac640c66a5c39ccb63fed31
+[2026-11-27 23:00:11]     | {"ok": false, "action": "buffer", "results": [{"channel": "6ac640c66a5c39ccb63fed31", "ok": false, "error": "Invalid post: Whoops, it looks like you've already got this one scheduled or posted around the same time. We're not able to post the same thing twice so close together."}]}
+[2026-11-27 23:00:11] --- 动作 [x] X (Twitter) 发布 结束: 失败 (3.6s) {"action": "buffer", "results": [{"channel": "6ac640c6", "ok": false}]} ---
+[2026-11-27 23:00:11] 
+[2026-11-27 23:00:11] ======================================================================
+[2026-11-27 23:00:11] 汇总报告
+[2026-11-27 23:00:11] ======================================================================
+[2026-11-27 23:00:11]   [FAIL] linkedin      2.8s  {"action": "buffer", "results": [{"channel": "6a9ecd14", "ok": false}]}
+[2026-11-27 23:00:11]   [FAIL] x             3.6s  {"action": "buffer", "results": [{"channel": "6ac640c6", "ok": false}]}
+[2026-11-27 23:00:11]   合计: 0/2 成功
+[2026-11-27 23:00:11] ======================================================================
+[2026-11-27 23:00:11] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-11-30 10:00:42] ======================================================================
+[2026-11-30 10:00:43] publish_all.py  文章=article_servo_braking_resistor_selection  标题=伺服驱动器制动电阻选型：功率、阻值、占空比的完整计算方法  区域=cn
+[2026-11-30 10:00:43] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-11-30 10:00:43] ======================================================================
+[2026-11-30 10:00:43] [索引] 索引已存在该文章，无需更新
+[2026-11-30 10:00:43] [sitemap] sitemap 已存在该文章，无需更新
+[2026-11-30 10:00:43] --- 动作 [website] 官网发布 (git push) 开始 ---
+[2026-11-30 10:00:43]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n1_website.py
+[2026-11-30 10:01:30]     | {"ok": true, "action": "website", "commit": "ebd529951d740d06203e65908415fbf9a06cdb39", "pushed": true}
+[2026-11-30 10:01:30] --- 动作 [website] 官网发布 (git push) 结束: 成功 (47.1s) {"action": "website", "commit": "ebd529951d740d06203e65908415fbf9a06cdb39", "pushed": true} ---
+[2026-11-30 10:01:33] --- 动作 [baidu] 百度推送 开始 ---
+[2026-11-30 10:01:33]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n2_baidu.py --slugs article_servo_braking_resistor_selection
+[2026-11-30 10:01:41]     | {"ok": true, "action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "raw": {"remain": 8, "success": 2}, "http": 200}
+[2026-11-30 10:01:41] --- 动作 [baidu] 百度推送 结束: 成功 (8.1s) {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200} ---
+[2026-11-30 10:01:44] --- 动作 [wechat] 微信公众号草稿 开始 ---
+[2026-11-30 10:01:44]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n9_wechat.py --slug article_servo_braking_resistor_selection
+[2026-11-30 10:01:45]     | {"ok": true, "action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-11-30 10:01:45] --- 动作 [wechat] 微信公众号草稿 结束: 成功 (0.5s) {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"} ---
+[2026-11-30 10:01:48] --- 动作 [supabase] Supabase 同步 开始 ---
+[2026-11-30 10:01:48]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n5_supabase.py --slug article_servo_braking_resistor_selection
+[2026-11-30 10:01:57]     | {"ok": true, "action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_servo_braking_resistor_selection", "product_id": "hv-wirewound", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_servo_braking_resistor_selection&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-11-30 10:01:57]     ! [warn] Supabase 网络不可达（existence check）：HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_servo_braking_resistor_selection&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-11-30 10:01:57] --- 动作 [supabase] Supabase 同步 结束: 成功 (8.9s) {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_servo_braking_resistor_selection", "product_id": "hv-wirewound", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_servo_braking_resistor_selection&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"} ---
+[2026-11-30 10:01:57] 
+[2026-11-30 10:01:57] ======================================================================
+[2026-11-30 10:01:57] 汇总报告
+[2026-11-30 10:01:57] ======================================================================
+[2026-11-30 10:01:57]   [OK  ] website      47.1s  {"action": "website", "commit": "ebd529951d740d06203e65908415fbf9a06cdb39", "pushed": true}
+[2026-11-30 10:01:57]   [OK  ] baidu         8.1s  {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200}
+[2026-11-30 10:01:57]   [OK  ] wechat        0.5s  {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-11-30 10:01:57]   [OK  ] supabase      8.9s  {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_servo_braking_resistor_selection", "product_id": "hv-wirewound", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_servo_braking_resistor_selection&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-11-30 10:01:57]   合计: 4/4 成功
+[2026-11-30 10:01:57] ======================================================================
+[2026-11-30 10:01:57] 已写入 work\published_manifest.json
+[2026-11-30 10:01:57] 全部动作成功。
+[2026-12-02 10:00:06] ======================================================================
+[2026-12-02 10:00:06] publish_all.py  文章=article_non_inductive_ignition_resistor  标题=为什么高端点火线圈用无感（非感性）抑制电阻？电感对高频的影响  区域=cn
+[2026-12-02 10:00:06] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-02 10:00:06] ======================================================================
+[2026-12-02 10:00:06] [索引] 已插入 articles.html 索引 (技术解析 · 2026-12-02) → 由 website 动作一并提交
+[2026-12-02 10:00:06] [sitemap] 已追加 sitemap.xml (https://www.hxo-lcr.cn/article_non_inductive_ignition_resistor.html · 2026-12-02) → 由 website 动作一并提交
+[2026-12-02 10:00:06] --- 动作 [website] 官网发布 (git push) 开始 ---
+[2026-12-02 10:00:06]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n1_website.py
+[2026-12-02 10:00:15]     | {"ok": true, "action": "website", "commit": "a4c691620cbd22149b5294b2261d703b40feb2cb", "pushed": true}
+[2026-12-02 10:00:15] --- 动作 [website] 官网发布 (git push) 结束: 成功 (8.5s) {"action": "website", "commit": "a4c691620cbd22149b5294b2261d703b40feb2cb", "pushed": true} ---
+[2026-12-02 10:00:18] --- 动作 [baidu] 百度推送 开始 ---
+[2026-12-02 10:00:18]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n2_baidu.py --slugs article_non_inductive_ignition_resistor
+[2026-12-02 10:00:18]     | {"ok": true, "action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "raw": {"remain": 8, "success": 2}, "http": 200}
+[2026-12-02 10:00:18] --- 动作 [baidu] 百度推送 结束: 成功 (0.7s) {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200} ---
+[2026-12-02 10:00:21] --- 动作 [wechat] 微信公众号草稿 开始 ---
+[2026-12-02 10:00:21]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n9_wechat.py --slug article_non_inductive_ignition_resistor
+[2026-12-02 10:00:22]     | {"ok": true, "action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-12-02 10:00:22] --- 动作 [wechat] 微信公众号草稿 结束: 成功 (0.5s) {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"} ---
+[2026-12-02 10:00:25] --- 动作 [supabase] Supabase 同步 开始 ---
+[2026-12-02 10:00:25]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n5_supabase.py --slug article_non_inductive_ignition_resistor
+[2026-12-02 10:00:38]     | {"ok": true, "action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_non_inductive_ignition_resistor", "product_id": "ig-c-ceramic", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_non_inductive_ignition_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-12-02 10:00:38]     ! [warn] Supabase 网络不可达（existence check）：HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_non_inductive_ignition_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-02 10:00:38] --- 动作 [supabase] Supabase 同步 结束: 成功 (12.9s) {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_non_inductive_ignition_resistor", "product_id": "ig-c-ceramic", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_non_inductive_ignition_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"} ---
+[2026-12-02 10:00:38] 
+[2026-12-02 10:00:38] ======================================================================
+[2026-12-02 10:00:38] 汇总报告
+[2026-12-02 10:00:38] ======================================================================
+[2026-12-02 10:00:38]   [OK  ] website       8.5s  {"action": "website", "commit": "a4c691620cbd22149b5294b2261d703b40feb2cb", "pushed": true}
+[2026-12-02 10:00:38]   [OK  ] baidu         0.7s  {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200}
+[2026-12-02 10:00:38]   [OK  ] wechat        0.5s  {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-12-02 10:00:38]   [OK  ] supabase     12.9s  {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_non_inductive_ignition_resistor", "product_id": "ig-c-ceramic", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_non_inductive_ignition_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-12-02 10:00:38]   合计: 4/4 成功
+[2026-12-02 10:00:38] ======================================================================
+[2026-12-02 10:00:38] 已写入 work\published_manifest.json
+[2026-12-02 10:00:38] 全部动作成功。
+[2026-12-04 10:00:20] ======================================================================
+[2026-12-04 10:00:20] publish_all.py  文章=article_welder_bleeder_resistor  标题=焊机/逆变焊机中的泄放电阻与制动电阻选型要点  区域=cn
+[2026-12-04 10:00:20] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-04 10:00:20] ======================================================================
+[2026-12-04 10:00:20] [索引] 已插入 articles.html 索引 (技术解析 · 2026-12-04) → 由 website 动作一并提交
+[2026-12-04 10:00:20] [sitemap] 已追加 sitemap.xml (https://www.hxo-lcr.cn/article_welder_bleeder_resistor.html · 2026-12-04) → 由 website 动作一并提交
+[2026-12-04 10:00:20] --- 动作 [website] 官网发布 (git push) 开始 ---
+[2026-12-04 10:00:20]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n1_website.py
+[2026-12-04 10:00:27]     | {"ok": true, "action": "website", "commit": "56bf4bcc29fe25075109cee68784a2a2754150e4", "pushed": true}
+[2026-12-04 10:00:27] --- 动作 [website] 官网发布 (git push) 结束: 成功 (6.9s) {"action": "website", "commit": "56bf4bcc29fe25075109cee68784a2a2754150e4", "pushed": true} ---
+[2026-12-04 10:00:30] --- 动作 [baidu] 百度推送 开始 ---
+[2026-12-04 10:00:30]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n2_baidu.py --slugs article_welder_bleeder_resistor
+[2026-12-04 10:00:31]     | {"ok": true, "action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "raw": {"remain": 8, "success": 2}, "http": 200}
+[2026-12-04 10:00:31] --- 动作 [baidu] 百度推送 结束: 成功 (0.9s) {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200} ---
+[2026-12-04 10:00:34] --- 动作 [wechat] 微信公众号草稿 开始 ---
+[2026-12-04 10:00:34]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n9_wechat.py --slug article_welder_bleeder_resistor
+[2026-12-04 10:00:34]     | {"ok": true, "action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-12-04 10:00:34] --- 动作 [wechat] 微信公众号草稿 结束: 成功 (0.5s) {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"} ---
+[2026-12-04 10:00:37] --- 动作 [supabase] Supabase 同步 开始 ---
+[2026-12-04 10:00:37]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n5_supabase.py --slug article_welder_bleeder_resistor
+[2026-12-04 10:00:46]     | {"ok": true, "action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_welder_bleeder_resistor", "product_id": "hv-wirewound", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_welder_bleeder_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-12-04 10:00:46]     ! [warn] Supabase 网络不可达（existence check）：HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_welder_bleeder_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-04 10:00:46] --- 动作 [supabase] Supabase 同步 结束: 成功 (8.4s) {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_welder_bleeder_resistor", "product_id": "hv-wirewound", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_welder_bleeder_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"} ---
+[2026-12-04 10:00:46] 
+[2026-12-04 10:00:46] ======================================================================
+[2026-12-04 10:00:46] 汇总报告
+[2026-12-04 10:00:46] ======================================================================
+[2026-12-04 10:00:46]   [OK  ] website       6.9s  {"action": "website", "commit": "56bf4bcc29fe25075109cee68784a2a2754150e4", "pushed": true}
+[2026-12-04 10:00:46]   [OK  ] baidu         0.9s  {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200}
+[2026-12-04 10:00:46]   [OK  ] wechat        0.5s  {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-12-04 10:00:46]   [OK  ] supabase      8.4s  {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_welder_bleeder_resistor", "product_id": "hv-wirewound", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_welder_bleeder_resistor&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-12-04 10:00:46]   合计: 4/4 成功
+[2026-12-04 10:00:46] ======================================================================
+[2026-12-04 10:00:46] 已写入 work\published_manifest.json
+[2026-12-04 10:00:46] 全部动作成功。
+[2026-12-07 10:00:06] ======================================================================
+[2026-12-07 10:00:06] publish_all.py  文章=article_thermal_fuse_temperatures  标题=温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=cn
+[2026-12-07 10:00:06] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-07 10:00:06] ======================================================================
+[2026-12-07 10:00:07] [索引] 已插入 articles.html 索引 (技术解析 · 2026-12-07) → 由 website 动作一并提交
+[2026-12-07 10:00:07] [sitemap] 已追加 sitemap.xml (https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html · 2026-12-07) → 由 website 动作一并提交
+[2026-12-07 10:00:07] --- 动作 [website] 官网发布 (git push) 开始 ---
+[2026-12-07 10:00:07]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n1_website.py
+[2026-12-07 10:00:14]     | {"ok": false, "action": "website", "error": "git push failed: fatal: unable to access 'https://github.com/hxo-resistor/ignition-coil-resistor.git/': schannel: failed to receive handshake, SSL/TLS connection failed\n"}
+[2026-12-07 10:00:14] --- 动作 [website] 官网发布 (git push) 结束: 失败 (6.9s) {"action": "website", "error": "git push failed: fatal: unable to access 'https://github.com/hxo-resistor/ignition-coil-resistor.git/': schannel: failed to receive handshake, SSL/TLS connection failed\n"} ---
+[2026-12-07 10:00:17] --- 动作 [baidu] 百度推送 开始 ---
+[2026-12-07 10:00:17]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n2_baidu.py --slugs article_thermal_fuse_temperatures
+[2026-12-07 10:00:17]     | {"ok": true, "action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "raw": {"remain": 8, "success": 2}, "http": 200}
+[2026-12-07 10:00:17] --- 动作 [baidu] 百度推送 结束: 成功 (0.7s) {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200} ---
+[2026-12-07 10:00:20] --- 动作 [wechat] 微信公众号草稿 开始 ---
+[2026-12-07 10:00:20]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n9_wechat.py --slug article_thermal_fuse_temperatures
+[2026-12-07 10:00:21]     | {"ok": true, "action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-12-07 10:00:21] --- 动作 [wechat] 微信公众号草稿 结束: 成功 (0.4s) {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"} ---
+[2026-12-07 10:00:24] --- 动作 [supabase] Supabase 同步 开始 ---
+[2026-12-07 10:00:24]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n5_supabase.py --slug article_thermal_fuse_temperatures
+[2026-12-07 10:01:00]     | {"ok": true, "action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_thermal_fuse_temperatures", "product_id": "rxf-otp-1w", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_thermal_fuse_temperatures&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-12-07 10:01:00]     ! [warn] Supabase 网络不可达（existence check）：HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_thermal_fuse_temperatures&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-07 10:01:00] --- 动作 [supabase] Supabase 同步 结束: 成功 (36.7s) {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_thermal_fuse_temperatures", "product_id": "rxf-otp-1w", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_thermal_fuse_temperatures&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"} ---
+[2026-12-07 10:01:00] 
+[2026-12-07 10:01:00] ======================================================================
+[2026-12-07 10:01:00] 汇总报告
+[2026-12-07 10:01:00] ======================================================================
+[2026-12-07 10:01:00]   [FAIL] website       6.9s  {"action": "website", "error": "git push failed: fatal: unable to access 'https://github.com/hxo-resistor/ignition-coil-resistor.git/': schannel: failed to receive handshake, SSL/TLS connection failed\n"}
+[2026-12-07 10:01:00]   [OK  ] baidu         0.7s  {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200}
+[2026-12-07 10:01:00]   [OK  ] wechat        0.4s  {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-12-07 10:01:00]   [OK  ] supabase     36.7s  {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_thermal_fuse_temperatures", "product_id": "rxf-otp-1w", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_thermal_fuse_temperatures&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-12-07 10:01:00]   合计: 3/4 成功
+[2026-12-07 10:01:00] ======================================================================
+[2026-12-07 10:01:00] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-12-08 00:05:18] ======================================================================
+[2026-12-08 00:05:18] publish_all.py  文章=article_thermal_fuse_temperatures  标题=温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl
+[2026-12-08 00:05:18] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-08 00:05:18] ======================================================================
+[2026-12-08 00:05:18] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-12-08 00:05:18]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text Holding vs acting vs limit temperature — get one wrong and your protection is decorative.
+
+Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs
+
+• 保持温度: 正常不动作
+• 动作温度: 221℃
+• 极限温度: 短时耐受上限
+• 选型裕度: 留 20~30%
+
+• Certifications: CQC
+• Real-world case: 充电器 RXF 精准动作，避免误动作与漏保护。
+• Manufacturing & QC: 动作温度全检。
+
+RXF 1W 12Ω 221℃, CQC certified, over-temp + over-current protection, 7-15 day lead.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #ThermalProtection #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-12-08 00:05:24]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-08 00:05:24]     ! 
+[2026-12-08 00:05:24]     ! The above exception was the direct cause of the following exception:
+[2026-12-08 00:05:24]     ! 
+[2026-12-08 00:05:24]     ! Traceback (most recent call last):
+[2026-12-08 00:05:24]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 00:05:24]     !     resp = conn.urlopen(
+[2026-12-08 00:05:24]     !         method=request.method,
+[2026-12-08 00:05:24]     !     ...<9 lines>...
+[2026-12-08 00:05:24]     !         chunked=chunked,
+[2026-12-08 00:05:24]     !     )
+[2026-12-08 00:05:24]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 00:05:24]     !     retries = retries.increment(
+[2026-12-08 00:05:24]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 00:05:24]     !     )
+[2026-12-08 00:05:24]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-08 00:05:24]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-08 00:05:24]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 00:05:24]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 00:05:24]     ! 
+[2026-12-08 00:05:24]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 00:05:24]     ! 
+[2026-12-08 00:05:24]     ! Traceback (most recent call last):
+[2026-12-08 00:05:24]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 00:05:24]     !     main()
+[2026-12-08 00:05:24]     !     ~~~~^^
+[2026-12-08 00:05:24]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 00:05:24]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 00:05:24]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 00:05:24]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 00:05:24]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 00:05:24]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 00:05:24]     !                                "Content-Type": "application/json"},
+[2026-12-08 00:05:24]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 00:05:24]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 00:05:24]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 00:05:24]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 00:05:24]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 00:05:24]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 00:05:24]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 00:05:24]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 00:05:24]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 00:05:24]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 00:05:24]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-08 00:05:24]     !     raise SSLError(e, request=request)
+[2026-12-08 00:05:24]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 00:05:24] --- 动作 [linkedin] LinkedIn 发布 结束: 失败 (5.9s) exit=1 ---
+[2026-12-08 00:05:27] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-12-08 00:05:27]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text 保持温度: 正常不动作 — Holding vs acting vs limit temperature — get one wrong and your protection is decorative. https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html #CQC #ThermalProtection #PowerElectronics --channels 6ac640c66a5c39ccb63fed31
+[2026-12-08 00:05:33]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-08 00:05:33]     ! 
+[2026-12-08 00:05:33]     ! The above exception was the direct cause of the following exception:
+[2026-12-08 00:05:33]     ! 
+[2026-12-08 00:05:33]     ! Traceback (most recent call last):
+[2026-12-08 00:05:33]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 00:05:33]     !     resp = conn.urlopen(
+[2026-12-08 00:05:33]     !         method=request.method,
+[2026-12-08 00:05:33]     !     ...<9 lines>...
+[2026-12-08 00:05:33]     !         chunked=chunked,
+[2026-12-08 00:05:33]     !     )
+[2026-12-08 00:05:33]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 00:05:33]     !     retries = retries.increment(
+[2026-12-08 00:05:33]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 00:05:33]     !     )
+[2026-12-08 00:05:33]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-08 00:05:33]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-08 00:05:33]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 00:05:33]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 00:05:33]     ! 
+[2026-12-08 00:05:33]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 00:05:33]     ! 
+[2026-12-08 00:05:33]     ! Traceback (most recent call last):
+[2026-12-08 00:05:33]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 00:05:33]     !     main()
+[2026-12-08 00:05:33]     !     ~~~~^^
+[2026-12-08 00:05:33]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 00:05:33]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 00:05:33]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 00:05:33]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 00:05:33]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 00:05:33]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 00:05:33]     !                                "Content-Type": "application/json"},
+[2026-12-08 00:05:33]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 00:05:33]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 00:05:33]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 00:05:33]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 00:05:33]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 00:05:33]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 00:05:33]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 00:05:33]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 00:05:33]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 00:05:33]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 00:05:33]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-08 00:05:33]     !     raise SSLError(e, request=request)
+[2026-12-08 00:05:33]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 00:05:33] --- 动作 [x] X (Twitter) 发布 结束: 失败 (5.9s) exit=1 ---
+[2026-12-08 00:05:33] 
+[2026-12-08 00:05:33] ======================================================================
+[2026-12-08 00:05:33] 汇总报告
+[2026-12-08 00:05:33] ======================================================================
+[2026-12-08 00:05:33]   [FAIL] linkedin      5.9s  exit=1
+[2026-12-08 00:05:33]   [FAIL] x             5.9s  exit=1
+[2026-12-08 00:05:33]   合计: 0/2 成功
+[2026-12-08 00:05:33] ======================================================================
+[2026-12-08 00:05:33] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-12-08 00:34:39] ======================================================================
+[2026-12-08 00:34:39] publish_all.py  文章=article_thermal_fuse_temperatures  标题=温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl
+[2026-12-08 00:34:39] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-08 00:34:39] ======================================================================
+[2026-12-08 00:34:39] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-12-08 00:34:39]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text Holding vs acting vs limit temperature — get one wrong and your protection is decorative.
+
+Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs
+
+• 保持温度: 正常不动作
+• 动作温度: 221℃
+• 极限温度: 短时耐受上限
+• 选型裕度: 留 20~30%
+
+• Certifications: CQC
+• Real-world case: 充电器 RXF 精准动作，避免误动作与漏保护。
+• Manufacturing & QC: 动作温度全检。
+
+RXF 1W 12Ω 221℃, CQC certified, over-temp + over-current protection, 7-15 day lead.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #ThermalProtection #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-12-08 00:34:45]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-08 00:34:45]     ! 
+[2026-12-08 00:34:45]     ! The above exception was the direct cause of the following exception:
+[2026-12-08 00:34:45]     ! 
+[2026-12-08 00:34:45]     ! Traceback (most recent call last):
+[2026-12-08 00:34:45]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 00:34:45]     !     resp = conn.urlopen(
+[2026-12-08 00:34:45]     !         method=request.method,
+[2026-12-08 00:34:45]     !     ...<9 lines>...
+[2026-12-08 00:34:45]     !         chunked=chunked,
+[2026-12-08 00:34:45]     !     )
+[2026-12-08 00:34:45]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 00:34:45]     !     retries = retries.increment(
+[2026-12-08 00:34:45]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 00:34:45]     !     )
+[2026-12-08 00:34:45]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-08 00:34:45]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-08 00:34:45]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 00:34:45]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 00:34:45]     ! 
+[2026-12-08 00:34:45]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 00:34:45]     ! 
+[2026-12-08 00:34:45]     ! Traceback (most recent call last):
+[2026-12-08 00:34:45]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 00:34:45]     !     main()
+[2026-12-08 00:34:45]     !     ~~~~^^
+[2026-12-08 00:34:45]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 00:34:45]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 00:34:45]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 00:34:45]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 00:34:45]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 00:34:45]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 00:34:45]     !                                "Content-Type": "application/json"},
+[2026-12-08 00:34:45]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 00:34:45]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 00:34:45]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 00:34:45]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 00:34:45]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 00:34:45]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 00:34:45]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 00:34:45]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 00:34:45]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 00:34:45]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 00:34:45]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-08 00:34:45]     !     raise SSLError(e, request=request)
+[2026-12-08 00:34:45]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 00:34:45] --- 动作 [linkedin] LinkedIn 发布 结束: 失败 (5.6s) exit=1 ---
+[2026-12-08 00:34:48] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-12-08 00:34:48]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text 保持温度: 正常不动作 — Holding vs acting vs limit temperature — get one wrong and your protection is decorative. https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html #CQC #ThermalProtection #PowerElectronics --channels 6ac640c66a5c39ccb63fed31
+[2026-12-08 00:34:54]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-08 00:34:54]     ! 
+[2026-12-08 00:34:54]     ! The above exception was the direct cause of the following exception:
+[2026-12-08 00:34:54]     ! 
+[2026-12-08 00:34:54]     ! Traceback (most recent call last):
+[2026-12-08 00:34:54]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 00:34:54]     !     resp = conn.urlopen(
+[2026-12-08 00:34:54]     !         method=request.method,
+[2026-12-08 00:34:54]     !     ...<9 lines>...
+[2026-12-08 00:34:54]     !         chunked=chunked,
+[2026-12-08 00:34:54]     !     )
+[2026-12-08 00:34:54]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 00:34:54]     !     retries = retries.increment(
+[2026-12-08 00:34:54]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 00:34:54]     !     )
+[2026-12-08 00:34:54]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-08 00:34:54]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-08 00:34:54]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 00:34:54]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 00:34:54]     ! 
+[2026-12-08 00:34:54]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 00:34:54]     ! 
+[2026-12-08 00:34:54]     ! Traceback (most recent call last):
+[2026-12-08 00:34:54]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 00:34:54]     !     main()
+[2026-12-08 00:34:54]     !     ~~~~^^
+[2026-12-08 00:34:54]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 00:34:54]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 00:34:54]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 00:34:54]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 00:34:54]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 00:34:54]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 00:34:54]     !                                "Content-Type": "application/json"},
+[2026-12-08 00:34:54]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 00:34:54]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 00:34:54]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 00:34:54]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 00:34:54]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 00:34:54]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 00:34:54]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 00:34:54]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 00:34:54]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 00:34:54]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 00:34:54]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-08 00:34:54]     !     raise SSLError(e, request=request)
+[2026-12-08 00:34:54]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 00:34:54] --- 动作 [x] X (Twitter) 发布 结束: 失败 (5.6s) exit=1 ---
+[2026-12-08 00:34:54] 
+[2026-12-08 00:34:54] ======================================================================
+[2026-12-08 00:34:54] 汇总报告
+[2026-12-08 00:34:54] ======================================================================
+[2026-12-08 00:34:54]   [FAIL] linkedin      5.6s  exit=1
+[2026-12-08 00:34:54]   [FAIL] x             5.6s  exit=1
+[2026-12-08 00:34:54]   合计: 0/2 成功
+[2026-12-08 00:34:54] ======================================================================
+[2026-12-08 00:34:54] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-12-08 01:04:42] ======================================================================
+[2026-12-08 01:04:42] publish_all.py  文章=article_thermal_fuse_temperatures  标题=温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl
+[2026-12-08 01:04:42] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-08 01:04:42] ======================================================================
+[2026-12-08 01:04:42] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-12-08 01:04:42]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text Holding vs acting vs limit temperature — get one wrong and your protection is decorative.
+
+Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs
+
+• 保持温度: 正常不动作
+• 动作温度: 221℃
+• 极限温度: 短时耐受上限
+• 选型裕度: 留 20~30%
+
+• Certifications: CQC
+• Real-world case: 充电器 RXF 精准动作，避免误动作与漏保护。
+• Manufacturing & QC: 动作温度全检。
+
+RXF 1W 12Ω 221℃, CQC certified, over-temp + over-current protection, 7-15 day lead.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #ThermalProtection #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-12-08 01:04:48]     ! Traceback (most recent call last):
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 779, in urlopen
+[2026-12-08 01:04:48]     !     self._prepare_proxy(conn)
+[2026-12-08 01:04:48]     !     ~~~~~~~~~~~~~~~~~~~^^^^^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 1074, in _prepare_proxy
+[2026-12-08 01:04:48]     !     conn.connect()
+[2026-12-08 01:04:48]     !     ~~~~~~~~~~~~^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connection.py", line 878, in connect
+[2026-12-08 01:04:48]     !     wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+[2026-12-08 01:04:48]     !                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[2026-12-08 01:04:48]     !         sock=sock,
+[2026-12-08 01:04:48]     !         ^^^^^^^^^^
+[2026-12-08 01:04:48]     !     ...<14 lines>...
+[2026-12-08 01:04:48]     !         assert_fingerprint=self.assert_fingerprint,
+[2026-12-08 01:04:48]     !         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:48]     !     )
+[2026-12-08 01:04:48]     !     ^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+[2026-12-08 01:04:48]     !     ssl_sock = ssl_wrap_socket(
+[2026-12-08 01:04:48]     !         sock=sock,
+[2026-12-08 01:04:48]     !     ...<8 lines>...
+[2026-12-08 01:04:48]     !         tls_in_tls=tls_in_tls,
+[2026-12-08 01:04:48]     !     )
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\ssl_.py", line 437, in ssl_wrap_socket
+[2026-12-08 01:04:48]     !     ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\ssl_.py", line 481, in _ssl_wrap_socket_impl
+[2026-12-08 01:04:48]     !     return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+[2026-12-08 01:04:48]     !            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\ssl.py", line 469, in wrap_socket
+[2026-12-08 01:04:48]     !     return self.sslsocket_class._create(
+[2026-12-08 01:04:48]     !            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[2026-12-08 01:04:48]     !         sock=sock,
+[2026-12-08 01:04:48]     !         ^^^^^^^^^^
+[2026-12-08 01:04:48]     !     ...<5 lines>...
+[2026-12-08 01:04:48]     !         session=session
+[2026-12-08 01:04:48]     !         ^^^^^^^^^^^^^^^
+[2026-12-08 01:04:48]     !     )
+[2026-12-08 01:04:48]     !     ^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\ssl.py", line 1103, in _create
+[2026-12-08 01:04:48]     !     self.do_handshake()
+[2026-12-08 01:04:48]     !     ~~~~~~~~~~~~~~~~~^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\ssl.py", line 1434, in do_handshake
+[2026-12-08 01:04:48]     !     self._sslobj.do_handshake()
+[2026-12-08 01:04:48]     !     ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[2026-12-08 01:04:48]     ! ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+[2026-12-08 01:04:48]     ! 
+[2026-12-08 01:04:48]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 01:04:48]     ! 
+[2026-12-08 01:04:48]     ! Traceback (most recent call last):
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 01:04:48]     !     resp = conn.urlopen(
+[2026-12-08 01:04:48]     !         method=request.method,
+[2026-12-08 01:04:48]     !     ...<9 lines>...
+[2026-12-08 01:04:48]     !         chunked=chunked,
+[2026-12-08 01:04:48]     !     )
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 01:04:48]     !     retries = retries.increment(
+[2026-12-08 01:04:48]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 01:04:48]     !     )
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 510, in increment
+[2026-12-08 01:04:48]     !     raise reraise(type(error), error, _stacktrace)
+[2026-12-08 01:04:48]     !           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+[2026-12-08 01:04:48]     !     raise value.with_traceback(tb)
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 779, in urlopen
+[2026-12-08 01:04:48]     !     self._prepare_proxy(conn)
+[2026-12-08 01:04:48]     !     ~~~~~~~~~~~~~~~~~~~^^^^^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 1074, in _prepare_proxy
+[2026-12-08 01:04:48]     !     conn.connect()
+[2026-12-08 01:04:48]     !     ~~~~~~~~~~~~^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connection.py", line 878, in connect
+[2026-12-08 01:04:48]     !     wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+[2026-12-08 01:04:48]     !                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[2026-12-08 01:04:48]     !         sock=sock,
+[2026-12-08 01:04:48]     !         ^^^^^^^^^^
+[2026-12-08 01:04:48]     !     ...<14 lines>...
+[2026-12-08 01:04:48]     !         assert_fingerprint=self.assert_fingerprint,
+[2026-12-08 01:04:48]     !         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:48]     !     )
+[2026-12-08 01:04:48]     !     ^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+[2026-12-08 01:04:48]     !     ssl_sock = ssl_wrap_socket(
+[2026-12-08 01:04:48]     !         sock=sock,
+[2026-12-08 01:04:48]     !     ...<8 lines>...
+[2026-12-08 01:04:48]     !         tls_in_tls=tls_in_tls,
+[2026-12-08 01:04:48]     !     )
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\ssl_.py", line 437, in ssl_wrap_socket
+[2026-12-08 01:04:48]     !     ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\ssl_.py", line 481, in _ssl_wrap_socket_impl
+[2026-12-08 01:04:48]     !     return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+[2026-12-08 01:04:48]     !            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\ssl.py", line 469, in wrap_socket
+[2026-12-08 01:04:48]     !     return self.sslsocket_class._create(
+[2026-12-08 01:04:48]     !            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[2026-12-08 01:04:48]     !         sock=sock,
+[2026-12-08 01:04:48]     !         ^^^^^^^^^^
+[2026-12-08 01:04:48]     !     ...<5 lines>...
+[2026-12-08 01:04:48]     !         session=session
+[2026-12-08 01:04:48]     !         ^^^^^^^^^^^^^^^
+[2026-12-08 01:04:48]     !     )
+[2026-12-08 01:04:48]     !     ^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\ssl.py", line 1103, in _create
+[2026-12-08 01:04:48]     !     self.do_handshake()
+[2026-12-08 01:04:48]     !     ~~~~~~~~~~~~~~~~~^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\ssl.py", line 1434, in do_handshake
+[2026-12-08 01:04:48]     !     self._sslobj.do_handshake()
+[2026-12-08 01:04:48]     !     ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[2026-12-08 01:04:48]     ! urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+[2026-12-08 01:04:48]     ! 
+[2026-12-08 01:04:48]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 01:04:48]     ! 
+[2026-12-08 01:04:48]     ! Traceback (most recent call last):
+[2026-12-08 01:04:48]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 01:04:48]     !     main()
+[2026-12-08 01:04:48]     !     ~~~~^^
+[2026-12-08 01:04:48]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 01:04:48]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 01:04:48]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:48]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 01:04:48]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 01:04:48]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 01:04:48]     !                                "Content-Type": "application/json"},
+[2026-12-08 01:04:48]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 01:04:48]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 01:04:48]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 01:04:48]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 01:04:48]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 01:04:48]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 01:04:48]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 711, in send
+[2026-12-08 01:04:48]     !     raise ConnectionError(err, request=request)
+[2026-12-08 01:04:48]     ! requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+[2026-12-08 01:04:48] --- 动作 [linkedin] LinkedIn 发布 结束: 失败 (6.1s) exit=1 ---
+[2026-12-08 01:04:51] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-12-08 01:04:51]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text 保持温度: 正常不动作 — Holding vs acting vs limit temperature — get one wrong and your protection is decorative. https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html #CQC #ThermalProtection #PowerElectronics --channels 6ac640c66a5c39ccb63fed31
+[2026-12-08 01:04:57]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-08 01:04:57]     ! 
+[2026-12-08 01:04:57]     ! The above exception was the direct cause of the following exception:
+[2026-12-08 01:04:57]     ! 
+[2026-12-08 01:04:57]     ! Traceback (most recent call last):
+[2026-12-08 01:04:57]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 01:04:57]     !     resp = conn.urlopen(
+[2026-12-08 01:04:57]     !         method=request.method,
+[2026-12-08 01:04:57]     !     ...<9 lines>...
+[2026-12-08 01:04:57]     !         chunked=chunked,
+[2026-12-08 01:04:57]     !     )
+[2026-12-08 01:04:57]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 01:04:57]     !     retries = retries.increment(
+[2026-12-08 01:04:57]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 01:04:57]     !     )
+[2026-12-08 01:04:57]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-08 01:04:57]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-08 01:04:57]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:57]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 01:04:57]     ! 
+[2026-12-08 01:04:57]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 01:04:57]     ! 
+[2026-12-08 01:04:57]     ! Traceback (most recent call last):
+[2026-12-08 01:04:57]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 01:04:57]     !     main()
+[2026-12-08 01:04:57]     !     ~~~~^^
+[2026-12-08 01:04:57]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 01:04:57]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 01:04:57]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:57]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 01:04:57]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 01:04:57]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 01:04:57]     !                                "Content-Type": "application/json"},
+[2026-12-08 01:04:57]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 01:04:57]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 01:04:57]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 01:04:57]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 01:04:57]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 01:04:57]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:04:57]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 01:04:57]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 01:04:57]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 01:04:57]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 01:04:57]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-08 01:04:57]     !     raise SSLError(e, request=request)
+[2026-12-08 01:04:57]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 01:04:57] --- 动作 [x] X (Twitter) 发布 结束: 失败 (5.8s) exit=1 ---
+[2026-12-08 01:04:57] 
+[2026-12-08 01:04:57] ======================================================================
+[2026-12-08 01:04:57] 汇总报告
+[2026-12-08 01:04:57] ======================================================================
+[2026-12-08 01:04:57]   [FAIL] linkedin      6.1s  exit=1
+[2026-12-08 01:04:57]   [FAIL] x             5.8s  exit=1
+[2026-12-08 01:04:57]   合计: 0/2 成功
+[2026-12-08 01:04:57] ======================================================================
+[2026-12-08 01:04:57] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-12-08 01:51:23] ======================================================================
+[2026-12-08 01:51:23] publish_all.py  文章=article_thermal_fuse_temperatures  标题=温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl
+[2026-12-08 01:51:23] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-08 01:51:23] ======================================================================
+[2026-12-08 01:51:23] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-12-08 01:51:23]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text Holding vs acting vs limit temperature — get one wrong and your protection is decorative.
+
+Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs
+
+• 保持温度: 正常不动作
+• 动作温度: 221℃
+• 极限温度: 短时耐受上限
+• 选型裕度: 留 20~30%
+
+• Certifications: CQC
+• Real-world case: 充电器 RXF 精准动作，避免误动作与漏保护。
+• Manufacturing & QC: 动作温度全检。
+
+RXF 1W 12Ω 221℃, CQC certified, over-temp + over-current protection, 7-15 day lead.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #ThermalProtection #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-12-08 01:51:30]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-08 01:51:30]     ! 
+[2026-12-08 01:51:30]     ! The above exception was the direct cause of the following exception:
+[2026-12-08 01:51:30]     ! 
+[2026-12-08 01:51:30]     ! Traceback (most recent call last):
+[2026-12-08 01:51:30]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 01:51:30]     !     resp = conn.urlopen(
+[2026-12-08 01:51:30]     !         method=request.method,
+[2026-12-08 01:51:30]     !     ...<9 lines>...
+[2026-12-08 01:51:30]     !         chunked=chunked,
+[2026-12-08 01:51:30]     !     )
+[2026-12-08 01:51:30]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 01:51:30]     !     retries = retries.increment(
+[2026-12-08 01:51:30]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 01:51:30]     !     )
+[2026-12-08 01:51:30]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-08 01:51:30]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-08 01:51:30]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:51:30]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 01:51:30]     ! 
+[2026-12-08 01:51:30]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 01:51:30]     ! 
+[2026-12-08 01:51:30]     ! Traceback (most recent call last):
+[2026-12-08 01:51:30]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 01:51:30]     !     main()
+[2026-12-08 01:51:30]     !     ~~~~^^
+[2026-12-08 01:51:30]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 01:51:30]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 01:51:30]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 01:51:30]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 01:51:30]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 01:51:30]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 01:51:30]     !                                "Content-Type": "application/json"},
+[2026-12-08 01:51:30]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 01:51:30]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 01:51:30]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 01:51:30]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 01:51:30]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 01:51:30]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:51:30]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 01:51:30]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 01:51:30]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 01:51:30]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 01:51:30]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-08 01:51:30]     !     raise SSLError(e, request=request)
+[2026-12-08 01:51:30]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 01:51:30] --- 动作 [linkedin] LinkedIn 发布 结束: 失败 (6.3s) exit=1 ---
+[2026-12-08 01:51:33] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-12-08 01:51:33]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text 保持温度: 正常不动作 — Holding vs acting vs limit temperature — get one wrong and your protection is decorative. https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html #CQC #ThermalProtection #PowerElectronics --channels 6ac640c66a5c39ccb63fed31
+[2026-12-08 01:51:39]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-08 01:51:39]     ! 
+[2026-12-08 01:51:39]     ! The above exception was the direct cause of the following exception:
+[2026-12-08 01:51:39]     ! 
+[2026-12-08 01:51:39]     ! Traceback (most recent call last):
+[2026-12-08 01:51:39]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 01:51:39]     !     resp = conn.urlopen(
+[2026-12-08 01:51:39]     !         method=request.method,
+[2026-12-08 01:51:39]     !     ...<9 lines>...
+[2026-12-08 01:51:39]     !         chunked=chunked,
+[2026-12-08 01:51:39]     !     )
+[2026-12-08 01:51:39]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 01:51:39]     !     retries = retries.increment(
+[2026-12-08 01:51:39]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 01:51:39]     !     )
+[2026-12-08 01:51:39]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-08 01:51:39]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-08 01:51:39]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:51:39]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 01:51:39]     ! 
+[2026-12-08 01:51:39]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 01:51:39]     ! 
+[2026-12-08 01:51:39]     ! Traceback (most recent call last):
+[2026-12-08 01:51:39]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 01:51:39]     !     main()
+[2026-12-08 01:51:39]     !     ~~~~^^
+[2026-12-08 01:51:39]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 01:51:39]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 01:51:39]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 01:51:39]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 01:51:39]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 01:51:39]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 01:51:39]     !                                "Content-Type": "application/json"},
+[2026-12-08 01:51:39]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 01:51:39]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 01:51:39]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 01:51:39]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 01:51:39]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 01:51:39]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 01:51:39]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 01:51:39]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 01:51:39]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 01:51:39]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 01:51:39]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-08 01:51:39]     !     raise SSLError(e, request=request)
+[2026-12-08 01:51:39]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 01:51:39] --- 动作 [x] X (Twitter) 发布 结束: 失败 (6.0s) exit=1 ---
+[2026-12-08 01:51:39] 
+[2026-12-08 01:51:39] ======================================================================
+[2026-12-08 01:51:39] 汇总报告
+[2026-12-08 01:51:39] ======================================================================
+[2026-12-08 01:51:39]   [FAIL] linkedin      6.3s  exit=1
+[2026-12-08 01:51:39]   [FAIL] x             6.0s  exit=1
+[2026-12-08 01:51:39]   合计: 0/2 成功
+[2026-12-08 01:51:39] ======================================================================
+[2026-12-08 01:51:39] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-12-08 02:04:39] ======================================================================
+[2026-12-08 02:04:39] publish_all.py  文章=article_thermal_fuse_temperatures  标题=温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl
+[2026-12-08 02:04:39] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-08 02:04:39] ======================================================================
+[2026-12-08 02:04:39] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-12-08 02:04:39]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text Holding vs acting vs limit temperature — get one wrong and your protection is decorative.
+
+Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs
+
+• 保持温度: 正常不动作
+• 动作温度: 221℃
+• 极限温度: 短时耐受上限
+• 选型裕度: 留 20~30%
+
+• Certifications: CQC
+• Real-world case: 充电器 RXF 精准动作，避免误动作与漏保护。
+• Manufacturing & QC: 动作温度全检。
+
+RXF 1W 12Ω 221℃, CQC certified, over-temp + over-current protection, 7-15 day lead.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #ThermalProtection #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-12-08 02:04:44]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-08 02:04:44]     ! 
+[2026-12-08 02:04:44]     ! The above exception was the direct cause of the following exception:
+[2026-12-08 02:04:44]     ! 
+[2026-12-08 02:04:44]     ! Traceback (most recent call last):
+[2026-12-08 02:04:44]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 02:04:44]     !     resp = conn.urlopen(
+[2026-12-08 02:04:44]     !         method=request.method,
+[2026-12-08 02:04:44]     !     ...<9 lines>...
+[2026-12-08 02:04:44]     !         chunked=chunked,
+[2026-12-08 02:04:44]     !     )
+[2026-12-08 02:04:44]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 02:04:44]     !     retries = retries.increment(
+[2026-12-08 02:04:44]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 02:04:44]     !     )
+[2026-12-08 02:04:44]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-08 02:04:44]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-08 02:04:44]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 02:04:44]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 02:04:44]     ! 
+[2026-12-08 02:04:44]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 02:04:44]     ! 
+[2026-12-08 02:04:44]     ! Traceback (most recent call last):
+[2026-12-08 02:04:44]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 02:04:44]     !     main()
+[2026-12-08 02:04:44]     !     ~~~~^^
+[2026-12-08 02:04:44]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 02:04:44]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 02:04:44]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 02:04:44]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 02:04:44]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 02:04:44]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 02:04:44]     !                                "Content-Type": "application/json"},
+[2026-12-08 02:04:44]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 02:04:44]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 02:04:44]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 02:04:44]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 02:04:44]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 02:04:44]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 02:04:44]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 02:04:44]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 02:04:44]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 02:04:44]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 02:04:44]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-08 02:04:44]     !     raise SSLError(e, request=request)
+[2026-12-08 02:04:44]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 02:04:44] --- 动作 [linkedin] LinkedIn 发布 结束: 失败 (5.5s) exit=1 ---
+[2026-12-08 02:04:47] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-12-08 02:04:47]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text 保持温度: 正常不动作 — Holding vs acting vs limit temperature — get one wrong and your protection is decorative. https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html #CQC #ThermalProtection #PowerElectronics --channels 6ac640c66a5c39ccb63fed31
+[2026-12-08 02:04:53]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-08 02:04:53]     ! 
+[2026-12-08 02:04:53]     ! The above exception was the direct cause of the following exception:
+[2026-12-08 02:04:53]     ! 
+[2026-12-08 02:04:53]     ! Traceback (most recent call last):
+[2026-12-08 02:04:53]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-08 02:04:53]     !     resp = conn.urlopen(
+[2026-12-08 02:04:53]     !         method=request.method,
+[2026-12-08 02:04:53]     !     ...<9 lines>...
+[2026-12-08 02:04:53]     !         chunked=chunked,
+[2026-12-08 02:04:53]     !     )
+[2026-12-08 02:04:53]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-08 02:04:53]     !     retries = retries.increment(
+[2026-12-08 02:04:53]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-08 02:04:53]     !     )
+[2026-12-08 02:04:53]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-08 02:04:53]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-08 02:04:53]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 02:04:53]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 02:04:53]     ! 
+[2026-12-08 02:04:53]     ! During handling of the above exception, another exception occurred:
+[2026-12-08 02:04:53]     ! 
+[2026-12-08 02:04:53]     ! Traceback (most recent call last):
+[2026-12-08 02:04:53]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-08 02:04:53]     !     main()
+[2026-12-08 02:04:53]     !     ~~~~^^
+[2026-12-08 02:04:53]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-08 02:04:53]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-08 02:04:53]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-08 02:04:53]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-08 02:04:53]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-08 02:04:53]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-08 02:04:53]     !                                "Content-Type": "application/json"},
+[2026-12-08 02:04:53]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-08 02:04:53]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-08 02:04:53]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-08 02:04:53]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-08 02:04:53]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-08 02:04:53]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-08 02:04:53]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-08 02:04:53]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-08 02:04:53]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-08 02:04:53]     !     r = adapter.send(request, **kwargs)
+[2026-12-08 02:04:53]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-08 02:04:53]     !     raise SSLError(e, request=request)
+[2026-12-08 02:04:53]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-08 02:04:53] --- 动作 [x] X (Twitter) 发布 结束: 失败 (5.7s) exit=1 ---
+[2026-12-08 02:04:53] 
+[2026-12-08 02:04:53] ======================================================================
+[2026-12-08 02:04:53] 汇总报告
+[2026-12-08 02:04:53] ======================================================================
+[2026-12-08 02:04:53]   [FAIL] linkedin      5.5s  exit=1
+[2026-12-08 02:04:53]   [FAIL] x             5.7s  exit=1
+[2026-12-08 02:04:53]   合计: 0/2 成功
+[2026-12-08 02:04:53] ======================================================================
+[2026-12-08 02:04:53] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-12-09 10:00:18] ======================================================================
+[2026-12-09 10:00:18] publish_all.py  文章=article_thermal_fuse_temperatures  标题=温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=cn
+[2026-12-09 10:00:18] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-09 10:00:18] ======================================================================
+[2026-12-09 10:00:18] [索引] 索引已存在该文章，无需更新
+[2026-12-09 10:00:18] [sitemap] sitemap 已存在该文章，无需更新
+[2026-12-09 10:00:18] --- 动作 [website] 官网发布 (git push) 开始 ---
+[2026-12-09 10:00:18]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n1_website.py
+[2026-12-09 10:00:23]     | {"ok": false, "action": "website", "error": "git push failed: fatal: unable to access 'https://github.com/hxo-resistor/ignition-coil-resistor.git/': schannel: failed to receive handshake, SSL/TLS connection failed\n"}
+[2026-12-09 10:00:23] --- 动作 [website] 官网发布 (git push) 结束: 失败 (5.6s) {"action": "website", "error": "git push failed: fatal: unable to access 'https://github.com/hxo-resistor/ignition-coil-resistor.git/': schannel: failed to receive handshake, SSL/TLS connection failed\n"} ---
+[2026-12-09 10:00:26] --- 动作 [baidu] 百度推送 开始 ---
+[2026-12-09 10:00:26]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n2_baidu.py --slugs article_thermal_fuse_temperatures
+[2026-12-09 10:00:27]     | {"ok": true, "action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "raw": {"remain": 8, "success": 2}, "http": 200}
+[2026-12-09 10:00:27] --- 动作 [baidu] 百度推送 结束: 成功 (0.9s) {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200} ---
+[2026-12-09 10:00:30] --- 动作 [wechat] 微信公众号草稿 开始 ---
+[2026-12-09 10:00:30]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n9_wechat.py --slug article_thermal_fuse_temperatures
+[2026-12-09 10:00:31]     | {"ok": true, "action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-12-09 10:00:31] --- 动作 [wechat] 微信公众号草稿 结束: 成功 (0.6s) {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"} ---
+[2026-12-09 10:00:34] --- 动作 [supabase] Supabase 同步 开始 ---
+[2026-12-09 10:00:34]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n5_supabase.py --slug article_thermal_fuse_temperatures
+[2026-12-09 10:01:14]     | {"ok": true, "action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_thermal_fuse_temperatures", "product_id": "rxf-otp-1w", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_thermal_fuse_temperatures&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-12-09 10:01:14]     ! [warn] Supabase 网络不可达（existence check）：HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_thermal_fuse_temperatures&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-09 10:01:14] --- 动作 [supabase] Supabase 同步 结束: 成功 (40.3s) {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_thermal_fuse_temperatures", "product_id": "rxf-otp-1w", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_thermal_fuse_temperatures&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"} ---
+[2026-12-09 10:01:14] 
+[2026-12-09 10:01:14] ======================================================================
+[2026-12-09 10:01:14] 汇总报告
+[2026-12-09 10:01:14] ======================================================================
+[2026-12-09 10:01:14]   [FAIL] website       5.6s  {"action": "website", "error": "git push failed: fatal: unable to access 'https://github.com/hxo-resistor/ignition-coil-resistor.git/': schannel: failed to receive handshake, SSL/TLS connection failed\n"}
+[2026-12-09 10:01:14]   [OK  ] baidu         0.9s  {"action": "baidu", "success": 2, "remain": 8, "not_same_site": [], "http": 200}
+[2026-12-09 10:01:14]   [OK  ] wechat        0.6s  {"action": "wechat", "skipped": true, "reason": "WECHAT_APPID/SECRET 未配置"}
+[2026-12-09 10:01:14]   [OK  ] supabase     40.3s  {"action": "supabase", "skipped": true, "reason": "supabase_unreachable", "slug": "article_thermal_fuse_temperatures", "product_id": "rxf-otp-1w", "error": "HTTPSConnectionPool(host='whnmtkrmvqayfhpmrdiq.supabase.co', port=443): Max retries exceeded with url: /rest/v1/content_packages?slug=eq.article_thermal_fuse_temperatures&select=id (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))"}
+[2026-12-09 10:01:14]   合计: 3/4 成功
+[2026-12-09 10:01:14] ======================================================================
+[2026-12-09 10:01:14] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-12-09 22:06:35] ======================================================================
+[2026-12-09 22:06:35] publish_all.py  文章=article_thermal_fuse_temperatures  标题=温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl
+[2026-12-09 22:06:35] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-09 22:06:35] ======================================================================
+[2026-12-09 22:06:35] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-12-09 22:06:35]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text Holding vs acting vs limit temperature — get one wrong and your protection is decorative.
+
+Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs
+
+• 保持温度: 正常不动作
+• 动作温度: 221℃
+• 极限温度: 短时耐受上限
+• 选型裕度: 留 20~30%
+
+• Certifications: CQC
+• Real-world case: 充电器 RXF 精准动作，避免误动作与漏保护。
+• Manufacturing & QC: 动作温度全检。
+
+RXF 1W 12Ω 221℃, CQC certified, over-temp + over-current protection, 7-15 day lead.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #ThermalProtection #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-12-09 22:06:36]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-09 22:06:36]     ! 
+[2026-12-09 22:06:36]     ! The above exception was the direct cause of the following exception:
+[2026-12-09 22:06:36]     ! 
+[2026-12-09 22:06:36]     ! Traceback (most recent call last):
+[2026-12-09 22:06:36]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-09 22:06:36]     !     resp = conn.urlopen(
+[2026-12-09 22:06:36]     !         method=request.method,
+[2026-12-09 22:06:36]     !     ...<9 lines>...
+[2026-12-09 22:06:36]     !         chunked=chunked,
+[2026-12-09 22:06:36]     !     )
+[2026-12-09 22:06:36]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-09 22:06:36]     !     retries = retries.increment(
+[2026-12-09 22:06:36]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-09 22:06:36]     !     )
+[2026-12-09 22:06:36]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-09 22:06:36]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-09 22:06:36]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-09 22:06:36]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-09 22:06:36]     ! 
+[2026-12-09 22:06:36]     ! During handling of the above exception, another exception occurred:
+[2026-12-09 22:06:36]     ! 
+[2026-12-09 22:06:36]     ! Traceback (most recent call last):
+[2026-12-09 22:06:36]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-09 22:06:36]     !     main()
+[2026-12-09 22:06:36]     !     ~~~~^^
+[2026-12-09 22:06:36]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-09 22:06:36]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-09 22:06:36]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-09 22:06:36]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-09 22:06:36]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-09 22:06:36]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-09 22:06:36]     !                                "Content-Type": "application/json"},
+[2026-12-09 22:06:36]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-09 22:06:36]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-09 22:06:36]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-09 22:06:36]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-09 22:06:36]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-09 22:06:36]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-09 22:06:36]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-09 22:06:36]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-09 22:06:36]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-09 22:06:36]     !     r = adapter.send(request, **kwargs)
+[2026-12-09 22:06:36]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-09 22:06:36]     !     raise SSLError(e, request=request)
+[2026-12-09 22:06:36]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-09 22:06:36] --- 动作 [linkedin] LinkedIn 发布 结束: 失败 (1.0s) exit=1 ---
+[2026-12-09 22:06:39] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-12-09 22:06:39]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text 保持温度: 正常不动作 — Holding vs acting vs limit temperature — get one wrong and your protection is decorative. https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html #CQC #ThermalProtection #PowerElectronics --channels 6ac640c66a5c39ccb63fed31
+[2026-12-09 22:06:40]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-09 22:06:40]     ! 
+[2026-12-09 22:06:40]     ! The above exception was the direct cause of the following exception:
+[2026-12-09 22:06:40]     ! 
+[2026-12-09 22:06:40]     ! Traceback (most recent call last):
+[2026-12-09 22:06:40]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-09 22:06:40]     !     resp = conn.urlopen(
+[2026-12-09 22:06:40]     !         method=request.method,
+[2026-12-09 22:06:40]     !     ...<9 lines>...
+[2026-12-09 22:06:40]     !         chunked=chunked,
+[2026-12-09 22:06:40]     !     )
+[2026-12-09 22:06:40]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-09 22:06:40]     !     retries = retries.increment(
+[2026-12-09 22:06:40]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-09 22:06:40]     !     )
+[2026-12-09 22:06:40]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-09 22:06:40]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-09 22:06:40]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-09 22:06:40]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-09 22:06:40]     ! 
+[2026-12-09 22:06:40]     ! During handling of the above exception, another exception occurred:
+[2026-12-09 22:06:40]     ! 
+[2026-12-09 22:06:40]     ! Traceback (most recent call last):
+[2026-12-09 22:06:40]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-09 22:06:40]     !     main()
+[2026-12-09 22:06:40]     !     ~~~~^^
+[2026-12-09 22:06:40]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-09 22:06:40]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-09 22:06:40]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-09 22:06:40]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-09 22:06:40]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-09 22:06:40]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-09 22:06:40]     !                                "Content-Type": "application/json"},
+[2026-12-09 22:06:40]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-09 22:06:40]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-09 22:06:40]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-09 22:06:40]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-09 22:06:40]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-09 22:06:40]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-09 22:06:40]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-09 22:06:40]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-09 22:06:40]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-09 22:06:40]     !     r = adapter.send(request, **kwargs)
+[2026-12-09 22:06:40]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-09 22:06:40]     !     raise SSLError(e, request=request)
+[2026-12-09 22:06:40]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-09 22:06:40] --- 动作 [x] X (Twitter) 发布 结束: 失败 (0.7s) exit=1 ---
+[2026-12-09 22:06:40] 
+[2026-12-09 22:06:40] ======================================================================
+[2026-12-09 22:06:40] 汇总报告
+[2026-12-09 22:06:40] ======================================================================
+[2026-12-09 22:06:40]   [FAIL] linkedin      1.0s  exit=1
+[2026-12-09 22:06:40]   [FAIL] x             0.7s  exit=1
+[2026-12-09 22:06:40]   合计: 0/2 成功
+[2026-12-09 22:06:40] ======================================================================
+[2026-12-09 22:06:40] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
+[2026-12-09 22:30:02] ======================================================================
+[2026-12-09 22:30:02] publish_all.py  文章=article_thermal_fuse_temperatures  标题=温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl
+[2026-12-09 22:30:02] 模式=REAL  only=全部  skip=['dashboard', 'zhihu']
+[2026-12-09 22:30:02] ======================================================================
+[2026-12-09 22:30:02] --- 动作 [linkedin] LinkedIn 发布 开始 ---
+[2026-12-09 22:30:02]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text Holding vs acting vs limit temperature — get one wrong and your protection is decorative.
+
+Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs
+
+• 保持温度: 正常不动作
+• 动作温度: 221℃
+• 极限温度: 短时耐受上限
+• 选型裕度: 留 20~30%
+
+• Certifications: CQC
+• Real-world case: 充电器 RXF 精准动作，避免误动作与漏保护。
+• Manufacturing & QC: 动作温度全检。
+
+RXF 1W 12Ω 221℃, CQC certified, over-temp + over-current protection, 7-15 day lead.
+
+Contact: resistor@hxo-lcr.cn | https://www.hxo-lcr.cn
+#CQC #ThermalProtection #PowerElectronics --channels 6a9ecd14cd8b9c702c228760
+[2026-12-09 22:30:03]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-09 22:30:03]     ! 
+[2026-12-09 22:30:03]     ! The above exception was the direct cause of the following exception:
+[2026-12-09 22:30:03]     ! 
+[2026-12-09 22:30:03]     ! Traceback (most recent call last):
+[2026-12-09 22:30:03]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-09 22:30:03]     !     resp = conn.urlopen(
+[2026-12-09 22:30:03]     !         method=request.method,
+[2026-12-09 22:30:03]     !     ...<9 lines>...
+[2026-12-09 22:30:03]     !         chunked=chunked,
+[2026-12-09 22:30:03]     !     )
+[2026-12-09 22:30:03]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-09 22:30:03]     !     retries = retries.increment(
+[2026-12-09 22:30:03]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-09 22:30:03]     !     )
+[2026-12-09 22:30:03]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-09 22:30:03]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-09 22:30:03]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-09 22:30:03]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-09 22:30:03]     ! 
+[2026-12-09 22:30:03]     ! During handling of the above exception, another exception occurred:
+[2026-12-09 22:30:03]     ! 
+[2026-12-09 22:30:03]     ! Traceback (most recent call last):
+[2026-12-09 22:30:03]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-09 22:30:03]     !     main()
+[2026-12-09 22:30:03]     !     ~~~~^^
+[2026-12-09 22:30:03]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-09 22:30:03]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-09 22:30:03]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-09 22:30:03]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-09 22:30:03]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-09 22:30:03]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-09 22:30:03]     !                                "Content-Type": "application/json"},
+[2026-12-09 22:30:03]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-09 22:30:03]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-09 22:30:03]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-09 22:30:03]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-09 22:30:03]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-09 22:30:03]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-09 22:30:03]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-09 22:30:03]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-09 22:30:03]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-09 22:30:03]     !     r = adapter.send(request, **kwargs)
+[2026-12-09 22:30:03]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-09 22:30:03]     !     raise SSLError(e, request=request)
+[2026-12-09 22:30:03]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-09 22:30:03] --- 动作 [linkedin] LinkedIn 发布 结束: 失败 (0.9s) exit=1 ---
+[2026-12-09 22:30:06] --- 动作 [x] X (Twitter) 发布 开始 ---
+[2026-12-09 22:30:06]     cmd: C:\Users\fwen8\AppData\Local\Programs\Python\Python315\python.exe C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py --title Holding vs Acting vs Limit Temperature: Making Sense of Thermal-Fuse Specs --text 保持温度: 正常不动作 — Holding vs acting vs limit temperature — get one wrong and your protection is decorative. https://www.hxo-lcr.cn/article_thermal_fuse_temperatures.html #CQC #ThermalProtection #PowerElectronics --channels 6ac640c66a5c39ccb63fed31
+[2026-12-09 22:30:07]     ! urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)
+[2026-12-09 22:30:07]     ! 
+[2026-12-09 22:30:07]     ! The above exception was the direct cause of the following exception:
+[2026-12-09 22:30:07]     ! 
+[2026-12-09 22:30:07]     ! Traceback (most recent call last):
+[2026-12-09 22:30:07]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 696, in send
+[2026-12-09 22:30:07]     !     resp = conn.urlopen(
+[2026-12-09 22:30:07]     !         method=request.method,
+[2026-12-09 22:30:07]     !     ...<9 lines>...
+[2026-12-09 22:30:07]     !         chunked=chunked,
+[2026-12-09 22:30:07]     !     )
+[2026-12-09 22:30:07]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+[2026-12-09 22:30:07]     !     retries = retries.increment(
+[2026-12-09 22:30:07]     !         method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+[2026-12-09 22:30:07]     !     )
+[2026-12-09 22:30:07]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+[2026-12-09 22:30:07]     !     raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2026-12-09 22:30:07]     !     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-09 22:30:07]     ! urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-09 22:30:07]     ! 
+[2026-12-09 22:30:07]     ! During handling of the above exception, another exception occurred:
+[2026-12-09 22:30:07]     ! 
+[2026-12-09 22:30:07]     ! Traceback (most recent call last):
+[2026-12-09 22:30:07]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 119, in <module>
+[2026-12-09 22:30:07]     !     main()
+[2026-12-09 22:30:07]     !     ~~~~^^
+[2026-12-09 22:30:07]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 111, in main
+[2026-12-09 22:30:07]     !     results = [create_post(c, text_for(c)) for c in channels]
+[2026-12-09 22:30:07]     !                ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+[2026-12-09 22:30:07]     !   File "C:\HXO_Workspace\ignition-coil-resistor\work\n8n\n4_buffer.py", line 75, in create_post
+[2026-12-09 22:30:07]     !     r = requests.post("https://api.buffer.com/graphql",
+[2026-12-09 22:30:07]     !                       headers={"Authorization": f"Bearer {TOKEN}",
+[2026-12-09 22:30:07]     !                                "Content-Type": "application/json"},
+[2026-12-09 22:30:07]     !                       json={"query": QUERY, "variables": variables}, timeout=30)
+[2026-12-09 22:30:07]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 134, in post
+[2026-12-09 22:30:07]     !     return request("post", url, data=data, json=json, **kwargs)
+[2026-12-09 22:30:07]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\api.py", line 71, in request
+[2026-12-09 22:30:07]     !     return session.request(method=method, url=url, **kwargs)
+[2026-12-09 22:30:07]     !            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-12-09 22:30:07]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 651, in request
+[2026-12-09 22:30:07]     !     resp = self.send(prep, **send_kwargs)
+[2026-12-09 22:30:07]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\sessions.py", line 784, in send
+[2026-12-09 22:30:07]     !     r = adapter.send(request, **kwargs)
+[2026-12-09 22:30:07]     !   File "C:\Users\fwen8\AppData\Local\Programs\Python\Python315\Lib\site-packages\requests\adapters.py", line 727, in send
+[2026-12-09 22:30:07]     !     raise SSLError(e, request=request)
+[2026-12-09 22:30:07]     ! requests.exceptions.SSLError: HTTPSConnectionPool(host='api.buffer.com', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1147)')))
+[2026-12-09 22:30:07] --- 动作 [x] X (Twitter) 发布 结束: 失败 (0.7s) exit=1 ---
+[2026-12-09 22:30:07] 
+[2026-12-09 22:30:07] ======================================================================
+[2026-12-09 22:30:07] 汇总报告
+[2026-12-09 22:30:07] ======================================================================
+[2026-12-09 22:30:07]   [FAIL] linkedin      0.9s  exit=1
+[2026-12-09 22:30:07]   [FAIL] x             0.7s  exit=1
+[2026-12-09 22:30:07]   合计: 0/2 成功
+[2026-12-09 22:30:07] ======================================================================
+[2026-12-09 22:30:07] 存在失败动作，未写 manifest（可修复后重跑，幂等）。
