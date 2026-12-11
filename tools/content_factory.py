@@ -67,6 +67,16 @@ PRODUCT_IMAGES = {
     "HVW": "product_hvw_wirewound.jpg",
 }
 
+# 露脸模式：尺寸图 + 认证图（tools/make_tech_images.py 从 PDF 生成，发帖必带）
+DIMENSION_IMAGES = {
+    "IG-C": "images/tech/IG-C_dimensions.png",
+    "IG-F": "images/tech/IG-F_dimensions.png",
+    "IG-S": "images/tech/IG-S_dimensions.png",
+    "RXF": "images/tech/RXF_dimensions.png",
+    "HVW": "images/tech/HVW_dimensions.png",
+}
+CERT_IMAGE = "images/tech/certifications.png"
+
 # 露脸模式：极短卡片（型号 + 核心参数 + 精准标签），中英双轨
 PRODUCT_CARD = {
     "IG-C": dict(
@@ -108,9 +118,11 @@ PRODUCT_CARD = {
 
 
 def build_card(product, region="cn"):
-    """露脸卡片：型号 + 核心参数 + 拿样一句话 + 联系方式 + 精准标签 + 产品图 URL。"""
+    """露脸卡片：型号 + 核心参数 + 拿样一句话 + 联系方式 + 精准标签 + 实拍图/尺寸图/认证图。"""
     card = PRODUCT_CARD[product]
-    img = f"{SITE}/{PRODUCT_IMAGES[product]}"
+    photo = f"{SITE}/{PRODUCT_IMAGES[product]}"
+    dim = f"{SITE}/{DIMENSION_IMAGES[product]}"
+    cert = f"{SITE}/{CERT_IMAGE}"
     if region == "en":
         text = (f"{card['model_en']} · {card['params_en']}\n"
                 f"In stock / free samples\n"
@@ -122,7 +134,7 @@ def build_card(product, region="cn"):
                 f"{CONTACT} | {SITE}\n"
                 f"{card['tags_cn']}")
     return {"product": product, "model": card["model"], "model_en": card["model_en"],
-            "image": img, "text": text,
+            "image": photo, "images": [photo, dim, cert], "text": text,
             "tags": card["tags_cn"] if region == "cn" else card["tags_en"]}
 
 

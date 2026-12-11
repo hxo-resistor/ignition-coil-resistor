@@ -67,9 +67,9 @@ def next_product():
     return roster[idx]
 
 
-def _post_buffer(text, image):
+def _post_buffer(text, images):
     cmd = [PY, str(N8N / "n4_buffer.py"), "--title", "HXO Resistor",
-           "--text", text, "--image", image]
+           "--text", text, "--image", ",".join(images)]
     r = subprocess.run(cmd, cwd=str(REPO), capture_output=True, text=True,
                        encoding="utf-8", errors="ignore", timeout=120)
     return r.returncode, r.stdout or "", r.stderr or ""
@@ -99,11 +99,13 @@ def run(slot=None, dry_run=False, all_models=False):
         cn = cn_map[card["product"]]
         print("=" * 60)
         print(card["text"])
-        print(f"图片: {card['image']}")
+        for u in card["images"]:
+            print(f"图片: {u}")
         print("-" * 60)
         print("[内贸中文卡片]")
         print(cn["text"])
-        print(f"图片: {cn['image']}")
+        for u in cn["images"]:
+            print(f"图片: {u}")
         print("=" * 60)
 
         _log_cn(cn)  # 内贸卡片排队（供微信公众号/1688/朋友圈素材）
@@ -111,7 +113,7 @@ def run(slot=None, dry_run=False, all_models=False):
         if dry_run:
             log(f"[dry-run] {card['model_en']} 未实际发布（海外 Buffer）")
             continue
-        rc, out, err = _post_buffer(card["text"], card["image"])
+        rc, out, err = _post_buffer(card["text"], card["images"])
         if out.strip():
             print(out)
         if err.strip():

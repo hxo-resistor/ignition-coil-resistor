@@ -65,15 +65,15 @@ def build_texts(title):
     return long_text, short_text
 
 
-def create_post(channel_id, text, image=None):
+def create_post(channel_id, text, images=None):
     inp = {
         "channelId": channel_id,
         "text": text,
         "schedulingType": "automatic",
         "mode": "addToQueue",
     }
-    if image:
-        inp["media"] = {"photoUrl": image}
+    if images:
+        inp["media"] = [{"photoUrl": u} for u in images]
     variables = {"input": inp}
     r = requests.post("https://api.buffer.com/graphql",
                       headers={"Authorization": f"Bearer {TOKEN}",
@@ -93,7 +93,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--title", required=True)
     ap.add_argument("--text", default="")
-    ap.add_argument("--image", default="", help="图片 URL（Buffer media.photoUrl）")
+    ap.add_argument("--image", default="", help="图片 URL，多图用逗号分隔（Buffer media.photoUrl）")
     ap.add_argument("--channels", nargs="*", default=[])
     a = ap.parse_args()
 
@@ -106,14 +106,16 @@ def main():
             return a.text
         return short_text if ch == TWITTER_CHANNEL_ID else long_text
 
+    images = [u.strip() for u in a.image.split(",") if u.strip()] if a.image else []
+
     if os.environ.get("HXO_DRY_RUN") == "1":
         emit({"ok": True, "action": "buffer", "dry_run": True,
               "channels": channels,
-              "image": a.image or None,
+              "images": images,
               "text_preview": {c: text_for(c)[:80] for c in channels}})
         return
 
-    results = [create_post(c, text_for(c), image=a.image or None) for c in channels]
+    results = [create_post(c, text_for(c), images=images or None) for c in channels]
     ok = any(r["ok"] for r in results)
     emit({"ok": ok, "action": "buffer", "results": results})
     if not ok:
