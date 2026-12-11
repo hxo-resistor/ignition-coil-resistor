@@ -65,13 +65,16 @@ def build_texts(title):
     return long_text, short_text
 
 
-def create_post(channel_id, text):
-    variables = {"input": {
+def create_post(channel_id, text, image=None):
+    inp = {
         "channelId": channel_id,
         "text": text,
         "schedulingType": "automatic",
         "mode": "addToQueue",
-    }}
+    }
+    if image:
+        inp["media"] = {"photoUrl": image}
+    variables = {"input": inp}
     r = requests.post("https://api.buffer.com/graphql",
                       headers={"Authorization": f"Bearer {TOKEN}",
                                "Content-Type": "application/json"},
@@ -90,6 +93,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--title", required=True)
     ap.add_argument("--text", default="")
+    ap.add_argument("--image", default="", help="图片 URL（Buffer media.photoUrl）")
     ap.add_argument("--channels", nargs="*", default=[])
     a = ap.parse_args()
 
@@ -105,10 +109,11 @@ def main():
     if os.environ.get("HXO_DRY_RUN") == "1":
         emit({"ok": True, "action": "buffer", "dry_run": True,
               "channels": channels,
+              "image": a.image or None,
               "text_preview": {c: text_for(c)[:80] for c in channels}})
         return
 
-    results = [create_post(c, text_for(c)) for c in channels]
+    results = [create_post(c, text_for(c), image=a.image or None) for c in channels]
     ok = any(r["ok"] for r in results)
     emit({"ok": ok, "action": "buffer", "results": results})
     if not ok:

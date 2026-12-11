@@ -58,6 +58,77 @@ DATASHEET_FILES = {
     "HVW": "Product_Catalog.pdf",
 }
 
+# 露脸模式：产品实拍图（仓库根目录，GitHub Pages 直接托管）
+PRODUCT_IMAGES = {
+    "IG-C": "product_ig_c.jpg",
+    "IG-F": "product_ig_f.jpg",
+    "IG-S": "product_ig_s.jpg",
+    "RXF": "product_thermal_fuse.jpg",
+    "HVW": "product_hvw_wirewound.jpg",
+}
+
+# 露脸模式：极短卡片（型号 + 核心参数 + 精准标签），中英双轨
+PRODUCT_CARD = {
+    "IG-C": dict(
+        model="IG-C 系列", model_en="IG-C series",
+        params_cn="30kV 耐压 · -55~275℃ · 1kΩ~20kΩ",
+        params_en="30kV withstand · -55~275℃ · 1kΩ~20kΩ",
+        tags_cn="#电阻 #电子元器件 #RoHS #点火线圈 #汽车电子",
+        tags_en="#Resistor #Electronics #RoHS #IgnitionCoil #Automotive",
+    ),
+    "IG-F": dict(
+        model="IG-F 系列", model_en="IG-F series",
+        params_cn="25kV 耐压 · 抗振 +30% · 玻纤芯",
+        params_en="25kV withstand · +30% vibration · glass-fiber core",
+        tags_cn="#电阻 #电子元器件 #RoHS #抗振 #点火线圈",
+        tags_en="#Resistor #Electronics #RoHS #Vibration #IgnitionCoil",
+    ),
+    "IG-S": dict(
+        model="IG-S 系列", model_en="IG-S series",
+        params_cn="40kV 耐压 · 350℃ · <0.1μH 无感",
+        params_en="40kV withstand · 350℃ · <0.1μH non-inductive",
+        tags_cn="#电阻 #电子元器件 #RoHS #无感 #汽车电子",
+        tags_en="#Resistor #Electronics #RoHS #NonInductive #Automotive",
+    ),
+    "RXF": dict(
+        model="RXF 系列", model_en="RXF series",
+        params_cn="1W 12Ω · 221℃ 熔断 · CQC",
+        params_en="1W 12Ω · 221℃ trip · CQC",
+        tags_cn="#电阻 #电子元器件 #温度保险 #RoHS #充电器",
+        tags_en="#Resistor #Electronics #ThermalFuse #RoHS #Charger",
+    ),
+    "HVW": dict(
+        model="HVW 系列", model_en="HVW series",
+        params_cn="0.1Ω~651kΩ · 1W~50W · 10kV+",
+        params_en="0.1Ω~651kΩ · 1W~50W · 10kV+",
+        tags_cn="#电阻 #电子元器件 #RoHS #高压 #制动电阻",
+        tags_en="#Resistor #Electronics #RoHS #HighVoltage #Braking",
+    ),
+}
+
+
+def build_card(product, region="cn"):
+    """露脸卡片：型号 + 核心参数 + 拿样一句话 + 联系方式 + 精准标签 + 产品图 URL。"""
+    card = PRODUCT_CARD[product]
+    img = f"{SITE}/{PRODUCT_IMAGES[product]}"
+    if region == "en":
+        text = (f"{card['model_en']} · {card['params_en']}\n"
+                f"In stock / free samples\n"
+                f"{CONTACT} | {SITE}\n"
+                f"{card['tags_en']}")
+    else:
+        text = (f"{card['model']} · {card['params_cn']}\n"
+                f"现货供应 / 免费拿样（加微信 {WECHAT_ID}）\n"
+                f"{CONTACT} | {SITE}\n"
+                f"{card['tags_cn']}")
+    return {"product": product, "model": card["model"], "model_en": card["model_en"],
+            "image": img, "text": text,
+            "tags": card["tags_cn"] if region == "cn" else card["tags_en"]}
+
+
+def build_card_roster(region="cn"):
+    return [build_card(p, region) for p in PRODUCT_CARD]
+
 # ---------------------------------------------------------------------------
 # 产品线 CTA（中英，用于结尾转化）
 # ---------------------------------------------------------------------------
