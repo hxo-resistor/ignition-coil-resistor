@@ -1,28 +1,18 @@
 {
-  "last_updated": "2026-12-11T09:03:11+08:00",
+  "last_updated": "2026-12-12T09:06:11+08:00",
   "window_days": 7,
   "recent_records": [
     {
       "date": "2026-12-11",
-      "time": "2026-12-11 00:12:40",
+      "time": "2026-12-11 10:00:06",
       "slug": "article_thermal_fuse_temperatures",
-      "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl",
-      "platforms": [],
-      "success": false,
-      "summary": "0/2 成功"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "2026-12-04 10:00:20",
-      "slug": "article_welder_bleeder_resistor",
-      "title": "焊机/逆变焊机中的泄放电阻与制动电阻选型要点  区域=cn",
+      "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=cn",
       "platforms": [
         "website",
-        "baidu",
         "supabase"
       ],
-      "success": true,
-      "summary": "4/4 成功"
+      "success": false,
+      "summary": "3/4 成功"
     }
   ],
   "platform_cumulative": [
@@ -53,22 +43,32 @@
     }
   ],
   "last_task": {
-    "time": "2026-12-11 00:12:40",
+    "time": "2026-12-11 10:00:06",
     "slug": "article_thermal_fuse_temperatures",
-    "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=intl",
+    "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=cn",
     "success": false,
-    "ok_count": 0,
-    "total": 2,
+    "ok_count": 3,
+    "total": 4,
     "actions": [
       {
-        "key": "linkedin",
-        "status": "失败",
-        "duration": 2.7
+        "key": "website",
+        "status": "成功",
+        "duration": 5.5
       },
       {
-        "key": "x",
+        "key": "baidu",
         "status": "失败",
-        "duration": 2.7
+        "duration": 2.5
+      },
+      {
+        "key": "wechat",
+        "status": "成功",
+        "duration": 0.4
+      },
+      {
+        "key": "supabase",
+        "status": "成功",
+        "duration": 14.7
       }
     ]
   },
@@ -87,7 +87,7 @@
     "count": null
   },
   "totals": {
-    "runs_logged": 41,
+    "runs_logged": 42,
     "published_manifest": 10,
     "official_articles": 45
   }
