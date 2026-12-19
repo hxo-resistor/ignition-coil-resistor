@@ -1,20 +1,7 @@
 {
-  "last_updated": "2026-12-16T19:32:19+08:00",
+  "last_updated": "2026-12-19T09:00:03+08:00",
   "window_days": 7,
-  "recent_records": [
-    {
-      "date": "2026-12-11",
-      "time": "2026-12-11 10:00:06",
-      "slug": "article_thermal_fuse_temperatures",
-      "title": "温度保险电阻的保持温度、动作温度、极限温度到底怎么理解？  区域=cn",
-      "platforms": [
-        "website",
-        "supabase"
-      ],
-      "success": false,
-      "summary": "3/4 成功"
-    }
-  ],
+  "recent_records": [],
   "platform_cumulative": [
     {
       "key": "website",
