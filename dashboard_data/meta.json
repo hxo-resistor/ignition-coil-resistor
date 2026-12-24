@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-19T09:00:03+08:00",
+  "last_updated": "2026-12-24T09:14:06+08:00",
   "version": "2.0",
   "source": "tools/update_dashboard.py",
   "official_article_count": 45,
   "published_count": 10,
   "topic_remaining": 8,
-  "content_hash": "0d3c986f14a4847f"
+  "content_hash": "95bbe016bbf8b24c"
 }
